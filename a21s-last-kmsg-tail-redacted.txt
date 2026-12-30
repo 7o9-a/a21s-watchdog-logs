@@ -1,0 +1,1922 @@
+<4>[  793.489292]  [4:      watchdogd:  411] secdbg_wdd_set_keepalive: wdd_info: 0x0000000032ca8950
+<6>[  793.489311]  [4:      watchdogd:  411] Watchdog: secdbg_wdd_set_keepalive RTC 2026-12-30 11:50 UTC
+<6>[  793.527018]  [0: irq/293-NVT-ts:  204] NVT-ts spi1.2: [sec_input] [R] tId:0 loc:e.C dd:0,0 mc:12 tc:0
+<6>[  793.650974]  [0:irq/141-11a0000:  218] [SSP] [M] AR--148,3060,2755 4
+<4>[  793.678273]  [2:        kswapd0:  115] mm_debug_count: 22 callbacks suppressed
+<4>[  794.203898]  [0: wpa_supplicant: 1185] slsi_mlme_get_sinfo_mib: 2 callbacks suppressed
+<6>[  796.757661] I[0:      swapper/0:    0] mif: LNK-RX(29): f8 ec 1d 00 19 00 55 00 07 06 03 61 63 63 0e 61 ...
+<6>[  797.667185]  [0:irq/141-11a0000:  218] [SSP] [M] AR--46,2903,2786 4
+<6>[  797.918235]  [2:  kworker/u16:2:  179] [SSP]      debug_work_func( 288): FW(1):22040800, Sensor state: 0x500198ea4f4116, En: 0x10000000000002, Reset cnt: 0[0 : C 0(0, 0), N 0, 0]
+<6>[  797.918271]  [2:  kworker/u16:2:  179] [SSP] accelerometer_sensor(1) : -152, 2849, 2858 (5990470885439) (160ms, 2000ms)
+<6>[  797.918295]  [2:  kworker/u16:2:  179] [SSP] device_orientation_wu(52) : (5661154000344) (66ms, 0ms)
+<6>[  797.918344]  [2:  kworker/u16:2:  179] fps_et5xx_work_func_debug: ldo: 0, sleep: 0, tz: 1, spi_value: 0x0, type: ET520
+<6>[  797.918370]  [2:  kworker/u16:2:  179] [SSP]     ssp_send_command( 258): cmd 3 type 255 subcmd 4 send_buf_len 0 timeout 0
+<6>[  798.561834]  [3:  kworker/u16:2:  179] sec-battery samsung_mobile_device:battery: sec_bat_cisd_check: [CISD] CAP_NOM 0mAh
+<3>[  798.561863]  [3:  kworker/u16:2:  179] sec_bat_thermal_check: co_c3: 0, c3_c2: 50, c2_c1: 150, c1_no: 150, no_wa: 410, wa_ov: 500, tz(NORMAL)
+<6>[  798.561968]  [3:  kworker/u16:2:  179] sec_bat_set_current_event: current event before(0x40000000), after(0x40000000)
+<6>[  798.561981]  [3:  kworker/u16:2:  179] sec_bat_set_current_event: current event before(0x40000000), after(0x40000000)
+<3>[  798.569992]  [3:  kworker/u16:2:  179] sec_bat_monitor_work: Fail to s2mu106-fuelgauge get POWER_SUPPLY_EXT_PROP_MONITOR_WORK (-22)
+<12>[  798.573231]  [0:android.hardwar:  685] healthd: battery l=47 v=3812 t=26.9 h=2 st=3 c=-164 fc=5000000 chg=
+<4>[  800.235107]  [3: wpa_supplicant: 1185] slsi_mlme_get_sinfo_mib: 2 callbacks suppressed
+<6>[  801.683234]  [0:irq/141-11a0000:  218] [SSP] [M] AR--410,2684,2679 4
+<6>[  803.489718]  [1:      watchdogd:  411] [Exynos][WDT][  INFO]: Watchdog cluster 1 keepalive!, wtcnt = b32b
+<6>[  803.491306]  [2:      watchdogd:  411] [Exynos][WDT][  INFO]: Watchdog cluster 0 keepalive!, wtcnt = fff5
+<4>[  803.492731]  [2:      watchdogd:  411] secdbg_wdd_set_keepalive: wdd_info: 0x0000000032ca8950
+<6>[  803.492757]  [2:      watchdogd:  411] Watchdog: secdbg_wdd_set_keepalive RTC 2026-12-30 11:51 UTC
+<6>[  803.806104]  [3:  kworker/u16:2:  179] [SSP]      debug_work_func( 288): FW(1):22040800, Sensor state: 0x500198ea4f4116, En: 0x10000000000002, Reset cnt: 0[0 : C 0(0, 0), N 0, 0]
+<6>[  803.806141]  [3:  kworker/u16:2:  179] [SSP] accelerometer_sensor(1) : -144, 2951, 2773 (5996414742238) (160ms, 2000ms)
+<6>[  803.806171]  [3:  kworker/u16:2:  179] [SSP] device_orientation_wu(52) : (5661154000344) (66ms, 0ms)
+<6>[  804.545193]  [1:    kworker/1:3:  261] [ISG5320A_SUB] capMain: 9249, cdc: 16669, baseline:11434, diff:5235, skip_data:0
+<6>[  804.576085]  [1:    kworker/1:3:  261] [ISG5320A] capMain: 4649, cdc: 22514, baseline:11907, diff:10607, skip_data:0
+<6>[  805.699579]  [0:irq/141-11a0000:  218] [SSP] [M] AR-981,3032,2804 4
+<6>[  805.717604] I[0:      swapper/0:    0] mif: LNK-RX(29): f8 ec 1d 00 19 00 56 00 07 06 03 63 63 63 0c 63 ...
+<6>[  806.138943]  [1:  kworker/u16:2:  179] s2mpu12_irq_work_func: master pmic interrupt(0x02, 0x00, 0x00, 0x00, 0x00, 0x00)
+<4>[  806.268259]  [1: wpa_supplicant: 1185] slsi_mlme_get_sinfo_mib: 2 callbacks suppressed
+<6>[  806.297313]  [7:  kworker/u16:2:  179] s2mpu12_irq_work_func: master pmic interrupt(0x01, 0x00, 0x00, 0x00, 0x00, 0x00)
+<6>[  806.317778]  [7:android.hardwar: 6476] fps_et5xx_ioctl: FP_SET_SPI_CLOCK, clock = 12500000
+<6>[  806.317839]  [7:android.hardwar: 6476] fps_et5xx_ioctl: FP_POWER_CONTROL, status = 1
+<6>[  806.317845]  [7:android.hardwar: 6476] fps_et5xx_power_control: status = 1
+<6>[  806.317851]  [7:android.hardwar: 6476] fps_et5xx_power_set: regulator, status 1
+<6>[  806.318415]  [7:android.hardwar: 6476] fps_et5xx_pin_control: idle
+<4>[  806.353718]  [1:tz_iwlog_thread:  193] SW> [TEEgris:SCrypto_x64] <INFO> SCrypto 2.5 is in FIPS approved mode
+<4>[  806.353734]  [1:tz_iwlog_thread:  193] SW> securefp: FINGERPRINT : TA_CreateEntryPoint
+<4>[  806.353739]  [1:tz_iwlog_thread:  193] SW> securefp: FINGERPRINT : TA_CreateEntryPoint GPIO_CONTROL(POWEROFF)
+<4>[  806.353743]  [1:tz_iwlog_thread:  193] SW> securefp: FINGERPRINT : TA_OpenSessionEntryPoint
+<4>[  806.353748]  [1:tz_iwlog_thread:  193] SW> securefp: FINGERPRINT : version://SEC_TA_VERSION:6.0.0.0//
+<6>[  806.356369]  [7:android.hardwar: 6476] fps_cpu_speedup_enable: cpu_speedup_enable
+<4>[  806.358235]  [3:tz_iwlog_thread:  193] SW> securefp: FINGERPRINT commandId : 1
+<4>[  806.358245]  [3:tz_iwlog_thread:  193] SW> securefp: getMetaEncKey
+<4>[  806.358249]  [3:tz_iwlog_thread:  193] SW> securefp: get_uniquekey. kdf
+<4>[  806.358254]  [3:tz_iwlog_thread:  193] SW> securefp: id 64 64 64
+<4>[  806.359634]  [7:tz_iwlog_thread:  193] SW> securefp: id 27616 27616 27616
+<4>[  806.359652]  [7:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 040101 1, 27308, 40960, 1635127608, 1635082272
+<4>[  806.359658]  [7:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 010101 =========TZ V 3.0.246.600=========
+<4>[  806.359662]  [7:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 020101 0, 0, 0, 1, 0, 0
+<4>[  806.359667]  [7:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 041101 0
+<4>[  806.359671]  [7:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 041201 1005, 10
+<4>[  806.359675]  [7:tz_iwlog_thread:  193] SW> securefp: ret op : 62
+<4>[  806.359680]  [7:tz_iwlog_thread:  193] SW> securefp: Trustlet Fingerprint::Returning 0
+<6>[  806.359861]  [2:android.hardwar: 6476] fps_cpu_speedup_disable: cpu_speedup_disable
+<4>[  806.363556]  [3:tz_iwlog_thread:  193] SW> securefp: FINGERPRINT commandId : 12
+<4>[  806.363572]  [3:tz_iwlog_thread:  193] SW> securefp: do_extra_control opcode : 83
+<4>[  806.363577]  [3:tz_iwlog_thread:  193] SW> securefp: Trustlet Fingerprint::Returning 0
+<6>[  806.363691]  [2:android.hardwar: 6476] fps_et5xx_ioctl: FP_POWER_CONTROL, status = 0
+<6>[  806.363699]  [2:android.hardwar: 6476] fps_et5xx_power_control: status = 0
+<6>[  806.363713]  [2:android.hardwar: 6476] fps_et5xx_power_set: regulator, status 0
+<6>[  806.364819]  [2:android.hardwar: 6476] fps_et5xx_pin_control: sleep
+<6>[  806.375168]  [2:android.hardwar: 6476] fps_et5xx_ioctl: FP_POWER_CONTROL, status = 1
+<6>[  806.375183]  [2:android.hardwar: 6476] fps_et5xx_power_control: status = 1
+<6>[  806.375190]  [2:android.hardwar: 6476] fps_et5xx_power_set: regulator, status 1
+<6>[  806.375808]  [1:android.hardwar: 6476] fps_et5xx_pin_control: idle
+<4>[  806.391546]  [6:tz_iwlog_thread:  193] SW> securefp: FINGERPRINT commandId : 12
+<4>[  806.391561]  [6:tz_iwlog_thread:  193] SW> securefp: do_extra_control opcode : 84
+<4>[  806.391565]  [6:tz_iwlog_thread:  193] SW> securefp: Trustlet Fingerprint::Returning 0
+<4>[  806.394062]  [6:tz_iwlog_thread:  193] SW> securefp: FINGERPRINT commandId : 1
+<4>[  806.394079]  [6:tz_iwlog_thread:  193] SW> securefp: getMetaEncKey
+<4>[  806.394083]  [6:tz_iwlog_thread:  193] SW> securefp: get_uniquekey. kdf
+<4>[  806.394088]  [6:tz_iwlog_thread:  193] SW> securefp: id 64 64 64
+<4>[  806.394092]  [6:tz_iwlog_thread:  193] SW> securefp: id 27616 27616 27616
+<4>[  806.394097]  [6:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 040101 1, 27308, 40960, 1635127608, 1635082272
+<4>[  806.394102]  [6:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 010101 =========TZ V 3.0.246.600=========
+<4>[  806.394107]  [6:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 020101 0, 1, 0, 1, 0, 1
+<4>[  806.394111]  [6:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 023301 0
+<4>[  806.394115]  [6:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 023302
+<4>[  806.394119]  [6:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 030100 0 
+<4>[  806.394124]  [6:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 030104 0
+<4>[  806.394128]  [6:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 028301 12500000
+<4>[  806.394132]  [6:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 028201 0, 4, 14, 5
+<4>[  806.396525]  [1:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 0296FF : 2
+<4>[  806.396540]  [1:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 0201FF 23, 3, 1, 0, 1, 0, 0
+<4>[  806.396546]  [1:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 041101 0
+<4>[  806.396551]  [1:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 041201 1001, 0
+<4>[  806.396557]  [1:tz_iwlog_thread:  193] SW> securefp: ret op : 41
+<4>[  806.396562]  [1:tz_iwlog_thread:  193] SW> securefp: Trustlet Fingerprint::Returning 0
+<6>[  806.396779]  [3:android.hardwar: 6476] fps_et5xx_ioctl: FP_DISABLE_SPI_CLOCK
+<6>[  806.396800]  [3:android.hardwar: 6476] fps_et5xx_ioctl: FP_SET_SPI_CLOCK, clock = 4000000
+<4>[  806.398047]  [1:tz_iwlog_thread:  193] SW> securefp: FINGERPRINT commandId : 1
+<4>[  806.398066]  [1:tz_iwlog_thread:  193] SW> securefp: getMetaEncKey
+<4>[  806.398078]  [1:tz_iwlog_thread:  193] SW> securefp: get_uniquekey. kdf
+<4>[  806.398089]  [1:tz_iwlog_thread:  193] SW> securefp: id 64 64 64
+<4>[  806.405666]  [3:tz_iwlog_thread:  193] SW> securefp: id 27616 27616 27616
+<4>[  806.405683]  [3:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 040101 1, 27308, 40960, 1635127608, 1635082272
+<4>[  806.405689]  [3:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 010101 =========TZ V 3.0.246.600=========
+<4>[  806.405694]  [3:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 020101 3, 1, 0, 1, 0, 1
+<4>[  806.405699]  [3:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 027501
+<4>[  806.405703]  [3:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 026501
+<4>[  806.405708]  [3:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 0265FF
+<4>[  806.414129]  [1:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 0275FF 0, 0, 5, 14
+<4>[  806.414148]  [1:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 028301 4000000
+<4>[  806.415436]  [3:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 023901 0
+<4>[  806.415454]  [3:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 023904, 5
+<4>[  806.415459]  [3:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 022705 0, 4, 1
+<4>[  806.415465]  [3:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 0201FF 24, 4, 1, 0, 1, 0, 0
+<4>[  806.415470]  [3:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 041101 0
+<4>[  806.415475]  [3:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 041201 1002, 0
+<4>[  806.415480]  [3:tz_iwlog_thread:  193] SW> securefp: ret op : 42
+<4>[  806.415485]  [3:tz_iwlog_thread:  193] SW> securefp: Trustlet Fingerprint::Returning 0
+<6>[  806.415722]  [6:android.hardwar: 6476] fps_et5xx_ioctl: FP_DISABLE_SPI_CLOCK
+<6>[  806.415748]  [6:android.hardwar: 6476] fps_et5xx_ioctl: FP_SET_SPI_CLOCK, clock = 12500000
+<4>[  806.418704]  [2:tz_iwlog_thread:  193] SW> securefp: FINGERPRINT commandId : 1
+<4>[  806.418720]  [2:tz_iwlog_thread:  193] SW> securefp: getMetaEncKey
+<4>[  806.418725]  [2:tz_iwlog_thread:  193] SW> securefp: get_uniquekey. kdf
+<4>[  806.418730]  [2:tz_iwlog_thread:  193] SW> securefp: id 64 64 64
+<4>[  806.418735]  [2:tz_iwlog_thread:  193] SW> securefp: id 27616 27616 27616
+<4>[  806.418740]  [2:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 040101 1, 27308, 40960, 1635127608, 1635082272
+<4>[  806.418745]  [2:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 010101 =========TZ V 3.0.246.600=========
+<4>[  806.418750]  [2:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 020101 4, 1, 0, 1, 0, 1
+<4>[  806.418755]  [2:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 028301 12500000
+<4>[  806.418760]  [2:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 0227FF : 22
+<4>[  806.430005]  [1:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 029003 : 11
+<4>[  806.430024]  [1:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 020119 : 70
+<4>[  806.430030]  [1:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 0201FF 0, 9, 1, 0, 1, 0, 0
+<4>[  806.430036]  [1:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 022502 0, 27244
+<4>[  806.430043]  [1:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 050133 19 57 46
+<4>[  806.430049]  [1:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 990701==>non-neon
+<4>[  806.430055]  [1:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 050111 0
+<4>[  806.430061]  [1:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 050110
+<4>[  806.430067]  [1:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 050115 : ET520_1.7.4_R3.11, 1.4.4.1.11
+<4>[  806.430073]  [1:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 041101 0
+<4>[  806.430079]  [1:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 041201 1, 0
+<4>[  806.430085]  [1:tz_iwlog_thread:  193] SW> securefp: ie 27616 27616 27616
+<4>[  806.430091]  [1:tz_iwlog_thread:  193] SW> securefp: getMetaEncKey
+<4>[  806.431139]  [0:tz_iwlog_thread:  193] SW> securefp: get_uniquekey. kdf
+<4>[  806.431148]  [0:tz_iwlog_thread:  193] SW> securefp: ie 64 64 64
+<4>[  806.431155]  [0:tz_iwlog_thread:  193] SW> securefp: ret op : 0
+<4>[  806.431161]  [0:tz_iwlog_thread:  193] SW> securefp: Trustlet Fingerprint::Returning 0
+<6>[  806.434672]  [0:android.hardwar: 6476] fps_cpu_speedup_enable: cpu_speedup_enable
+<4>[  806.440407]  [2:tz_iwlog_thread:  193] SW> securefp: FINGERPRINT commandId : 5
+<4>[  806.440421]  [2:tz_iwlog_thread:  193] SW> securefp: getMetaEncKey
+<4>[  806.440427]  [2:tz_iwlog_thread:  193] SW> securefp: get_uniquekey. kdf
+<4>[  806.440433]  [2:tz_iwlog_thread:  193] SW> securefp: id 64 64 64
+<4>[  806.440439]  [2:tz_iwlog_thread:  193] SW> securefp: id 320 320 320
+<4>[  806.440444]  [2:tz_iwlog_thread:  193] SW> securefp: get_uniquekey. kdf
+<4>[  806.440450]  [2:tz_iwlog_thread:  193] SW> securefp: id 64 64 64
+<4>[  806.442024]  [7:tz_iwlog_thread:  193] SW> securefp: id 170336 170336 170336
+<4>[  806.442039]  [7:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 040703
+<4>[  806.442044]  [7:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 040704 enroll feature: 68, 2, 152, 7, 119, finger num: 0,  enrollment temp size: 169995
+<4>[  806.446017]  [2:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 050506 0 169995 2 152 7
+<4>[  806.482001]  [6:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 991501==>
+<4>[  806.482016]  [6:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 9915FF==>
+<4>[  806.516758]  [7:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 050701 0
+<4>[  806.516773]  [7:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 021701 9, 0
+<4>[  806.516777]  [7:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 023301 1
+<4>[  806.516782]  [7:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 0217FF 10, 0, 0, 0, 0
+<4>[  806.516787]  [7:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 041101 0
+<4>[  806.516791]  [7:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 041201 1, 0
+<4>[  806.516795]  [7:tz_iwlog_thread:  193] SW> securefp: ret op : 0
+<4>[  806.516799]  [7:tz_iwlog_thread:  193] SW> securefp: Trustlet Fingerprint::Returning 0
+<4>[  806.518082]  [2:tz_iwlog_thread:  193] SW> securefp: FINGERPRINT commandId : 6
+<4>[  806.518095]  [2:tz_iwlog_thread:  193] SW> securefp: aed: 0
+<4>[  806.518101]  [2:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 040801
+<4>[  806.518108]  [2:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 050701 1
+<4>[  806.518114]  [2:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 021801 10, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0
+<4>[  806.518120]  [2:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 021802 10, t:1514295406
+<4>[  806.518134]  [2:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 023301 1
+<4>[  806.522839]  [0:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 027501
+<4>[  806.522856]  [0:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 026501
+<4>[  806.522862]  [0:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 0265FF
+<4>[  806.534981]  [0:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 0275FF 0, 0, 5, 4
+<4>[  806.534999]  [0:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 026501
+<4>[  806.535006]  [0:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 0265FF
+<4>[  806.535012]  [0:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 026401
+<4>[  806.535018]  [0:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 0264FF
+<4>[  806.542359]  [5:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) empty_solution 1, 1, 0
+<4>[  806.542375]  [5:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 022101
+<4>[  806.542380]  [5:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 0221FF
+<4>[  806.542385]  [5:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 021825 : 0 03e7
+<4>[  806.542389]  [5:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 023401 1
+<4>[  806.542393]  [5:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 023402
+<4>[  806.542398]  [5:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 030202 0
+<4>[  806.542402]  [5:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 021807
+<4>[  806.542406]  [5:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 041101 0
+<4>[  806.542411]  [5:tz_iwlog_thread:  193] SW> securefp: (FPLOG) (INFO) 041201 5, -1
+<4>[  806.542415]  [5:tz_iwlog_thread:  193] SW> securefp: bi 0 mbi -1 il 1:
+<4>[  806.542419]  [5:tz_iwlog_thread:  193] SW> securefp: ret op : 4
+<4>[  806.542423]  [5:tz_iwlog_thread:  193] SW> securefp: Trustlet Fingerprint::Returning 0
+<6>[  806.542967]  [6:android.hardwar: 6476] fps_et5xx_Interrupt_Init: int_ctrl = 8 detect_period = 10 detect_threshold = 1
+<6>[  806.543007]  [6:android.hardwar: 6476] wake enabled for irq 299
+<6>[  806.543041]  [6:android.hardwar: 6476] fps_et5xx_ioctl: FP_DISABLE_SPI_CLOCK
+<6>[  806.543129]  [6:android.hardwar: 6476] fps_cpu_speedup_disable: cpu_speedup_disable
+<3>[  806.810286]  [1:   binder:707_2:  707] get_subdev_actual_brightness bl-0 has no brt_tbl.lum
+<3>[  806.810305]  [1:   binder:707_2:  707] get_subdev_actual_brightness bl-0 has no brt_tbl.lum
+<6>[  806.810321]  [1:   binder:707_2:  707] panel_bl_set_brightness bl-0 dim:table plat_br:0 br[0]:0 nit:-22(0.00) acl:on(5)
+<6>[  806.815271]  [0:android.hardwar:  687] [SSP] disable_legacy_sensor( 109): REMOVE device_orientation_wu, type 52
+<6>[  806.815305]  [0:android.hardwar:  687] [SSP]     ssp_send_command( 258): cmd 1 type 52 subcmd 0 send_buf_len 4 timeout 0
+<6>[  806.846409]  [1:   binder:707_2:  707] decon: decon_notifier: blank_mode: 4, 10, + POWERDOWN, EARLY_EVENT_BLANK
+<6>[  806.846421]  [1:   binder:707_2:  707] PANEL:INFO:panel_fb_notifier:EARLY BLANK POWER DOWN
+<6>[  806.846433]  [1:   binder:707_2:  707] NVT-ts spi1.2: [sec_input] event=16, *blank=4
+<6>[  806.846443]  [1:   binder:707_2:  707] NVT-ts spi1.2: [sec_input] nvt_ts_suspend : start ear_detect:0, aot:1
+<6>[  806.846456]  [1:   binder:707_2:  707] NVT-ts spi1.2: [sec_input] enable=0, desc->depth=1
+<6>[  806.846469]  [1:   binder:707_2:  707] NVT-ts spi1.2: [sec_input] nvt_ts_lcd_power_ctrl 1 done
+<6>[  806.846557]  [1:   binder:707_2:  707] NVT-ts spi1.2: [sec_input] enable=1, desc->depth=0
+<6>[  806.846568]  [1:   binder:707_2:  707] NVT-ts spi1.2: [sec_input] nvt_ts_suspend: lpm mode
+<12>[  806.860052]  [1:android.hardwar:  685] healthd: battery l=47 v=3812 t=26.9 h=2 st=3 c=-164 fc=5000000 chg=
+<6>[  806.886488]  [2:android.hardwar:  687] [SSP] disable_legacy_sensor( 109): REMOVE accelerometer_sensor, type 1
+<6>[  806.886502]  [2:android.hardwar:  687] [SSP]     ssp_send_command( 258): cmd 1 type 1 subcmd 0 send_buf_len 4 timeout 0
+<6>[  806.905979]  [2:   binder:707_2:  707] NVT-ts spi1.2: [sec_input] tc:0 ver:117200011// #12 11
+<6>[  806.905996]  [2:   binder:707_2:  707] NVT-ts spi1.2: [sec_input] nvt_ts_suspend : end
+<6>[  806.906008]  [2:   binder:707_2:  707] decon: decon_blank + blank_mode: 4, decon-0 POWERDOWN mode: 0 type (0: DSI, 1: eDP, 2:DP, 3: WB)
+<6>[  806.906015]  [2:   binder:707_2:  707] decon: decon-0 decon_disable +
+<6>[  806.906027]  [2:   binder:707_2:  707] PANEL:INFO:panel_core_ioctl:PANEL_IOC_SLEEP_IN
+<6>[  806.906036]  [2:   binder:707_2:  707] panel_set_gpio_irq disable_irq err-fg
+<4>[  806.914755]  [2:tz_iwlog_thread:  193] SW> keymaster [WRN] (swd_run_cb:251) swd_import_key() returns 0
+<6>[  806.923279]  [3:   binder:707_2:  707] panel_sleep_in panel_state:NORMAL -> ON
+<6>[  806.924172]  [3:   binder:707_2:  707] dsim: dsim-0 dsim_disable +
+<4>[  806.924295]  [7:tz_iwlog_thread:  193] SW> keymaster [WRN] (swd_run_cb:251) swd_import_key() returns 0
+<6>[  806.924684]  [3:   binder:707_2:  707] PANEL:INFO:panel_core_ioctl:PANEL_IOC_SET_POWER
+<4>[  806.927619]  [2:tz_iwlog_thread:  193] SW> keymaster [WRN] (swd_run_cb:251) swd_add_rng_entropy() returns 0
+<6>[  806.960472]  [4: wpa_supplicant: 1185] ieee80211 phy.: wlbt: I: slsi_ioctl: command: SETSUSPENDMODE 1
+<6>[  806.989962]  [3:   binder:707_2:  707] decon_board: 836: do_list: regulator_disable use_count(1), gpio_lcd_rst
+<6>[  806.997213] I[0: HeapTaskDaemon: 3842] mif: LNK-RX(29): f8 ec 1d 00 19 00 57 00 07 06 03 66 63 63 09 66 ...
+<6>[  807.002022]  [1:   binder:707_2:  707] __set_panel_power PANEL_I2C_EXIT_SEQ SKIP
+<6>[  807.006078]  [3:   binder:707_2:  707] decon_board: 836: do_list: regulator_disable use_count(1), gpio_lcd_bl_en
+<6>[  807.013407]  [1:   binder:707_2:  707] decon_board: 836: do_list: regulator_disable use_count(1), vdd_ldo28
+<6>[  807.050011]  [3:   binder:707_2:  707] __set_panel_power [off]
+<6>[  807.050025]  [3:   binder:707_2:  707] panel_power_off panel_state:ON -> OFF
+<6>[  807.050062]  [3:   binder:707_2:  707] dsim: dsim-0 dsim_disable - (state:ON -> OFF)
+<4>[  807.050074]  [3:   binder:707_2:  707] exynos-decon 13060000.decon_f: pm_relax
+<6>[  807.050079]  [3:   binder:707_2:  707] decon: decon-0 decon_disable - (state:ON -> OFF)
+<6>[  807.050085]  [3:   binder:707_2:  707] decon: decon_blank - blank_mode: 4, 0
+<6>[  807.050095]  [3:   binder:707_2:  707] decon: decon_notifier: blank_mode: 4, 09, - POWERDOWN, EVENT_BLANK      , 144(0,144,0)
+<6>[  807.050100]  [3:   binder:707_2:  707] PANEL:INFO:panel_fb_notifier:BLANK POWER DOWN
+<3>[  807.050109]  [3:   binder:707_2:  707] get_subdev_actual_brightness bl-0 has no brt_tbl.lum
+<3>[  807.050114]  [3:   binder:707_2:  707] get_subdev_actual_brightness bl-0 has no brt_tbl.lum
+<6>[  807.050121]  [3:   binder:707_2:  707] panel_bl_set_brightness bl-0 dim:table plat_br:0 br[0]:0 nit:-22(0.00) acl:on(5)
+<3>[  807.050127]  [3:   binder:707_2:  707] PANEL:WARN:excute_seqtbl_nolock:dsim off
+<3>[  807.050131]  [3:   binder:707_2:  707] panel_bl_set_brightness, failed to write seqtbl
+<3>[  807.050136]  [3:   binder:707_2:  707] panel_update_brightness, failed to set_brightness (ret -5)
+<6>[  807.050173]  [3:   binder:707_2:  707] decon: DOZE mode is disabled
+<6>[  807.518599]  [2:   binder:440_6: 2007] PM: suspend entry 2026-12-30 11:51 UTC
+<6>[  807.518635]  [1:   binder:440_6: 2007] PM: Syncing filesystems ... done.
+<7>[  807.540668]  [1:   binder:440_6: 2007] PM: Preparing system for sleep (deep)
+<6>[  807.540688]  [1:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> rcu_pm_notify call +
+<6>[  807.540698]  [1:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> rcu_pm_notify call -
+<6>[  807.540713]  [1:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> cpu_hotplug_pm_callback call +
+<6>[  807.540723]  [1:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> cpu_hotplug_pm_callback call -
+<6>[  807.540734]  [1:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> exynos_cpuhp_pm_notifier call +
+<6>[  807.540744]  [1:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> exynos_cpuhp_pm_notifier call -
+<6>[  807.540756]  [1:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> hungtask_pm_notify call +
+<6>[  807.540766]  [1:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> hungtask_pm_notify call -
+<6>[  807.540779]  [1:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> thermal_pm_notify call +
+<6>[  807.540788]  [1:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> thermal_pm_notify call -
+<6>[  807.540800]  [1:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> wg_pm_notification call +
+<6>[  807.540810]  [1:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> wg_pm_notification call -
+<6>[  807.540821]  [1:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> dwc3_otg_pm_notifier call +
+<6>[  807.540828]  [1:   binder:440_6: 2007] dwc3_otg_pm_notifier suspend prepare
+<6>[  807.540837]  [1:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> dwc3_otg_pm_notifier call -
+<6>[  807.540848]  [1:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> exynos_cpufreq_pm_notifier call +
+<6>[  807.549342]  [1:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> exynos_cpufreq_pm_notifier call -
+<6>[  807.549369]  [1:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> mmc_pm_notify call +
+<6>[  807.549385]  [1:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> mmc_pm_notify call -
+<6>[  807.549398]  [1:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> mmc_pm_notify call +
+<6>[  807.549412]  [1:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> mmc_pm_notify call -
+<6>[  807.549428]  [1:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> abox_pm_notifier call +
+<6>[  807.549452]  [1:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> abox_pm_notifier call -
+<6>[  807.549469]  [1:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> wakeup_reason_pm_event call +
+<6>[  807.549485]  [1:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> wakeup_reason_pm_event call -
+<6>[  807.549501]  [1:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> mmc_rpmb_pm_notifier call +
+<6>[  807.549517]  [1:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> mmc_rpmb_pm_notifier call -
+<6>[  807.549534]  [1:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> suspend_resume_pm_event call +
+<6>[  807.549547]  [1:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> suspend_resume_pm_event call -
+<6>[  807.549563]  [1:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> idletimer_resume call +
+<6>[  807.549576]  [1:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> idletimer_resume call -
+<6>[  807.549594]  [0:           SINR:  928] Freezing user space processes ... 
+<6>[  807.552144]  [0:           SINR:  928] drb: misc_poll: poll done by SINR (0)
+<4>[  807.558378]  [1:   binder:440_6: 2007] (elapsed 0.008 seconds) done.
+<6>[  807.558409]  [1:   binder:440_6: 2007] OOM killer disabled.
+<6>[  807.558419]  [1:   binder:440_6: 2007] Freezing remaining freezable tasks ... (elapsed 0.005 seconds) done.
+<7>[  807.563647]  [1:   binder:440_6: 2007] PM: Suspending system (deep)
+<4>[  807.563661]  [1:   binder:440_6: 2007] Suspending console(s) (use no_console_suspend to debug)
+<6>[  807.563952]  [1:   binder:440_6: 2007] contexthub_prepare
+<6>[  807.563967]  [1:   binder:440_6: 2007] [SSP]          ssp_suspend( 793): 
+<6>[  807.564058]  [1:   binder:440_6: 2007] sec-battery samsung_mobile_device:battery: sec_battery_prepare: Start
+<6>[  807.564082]  [1:   binder:440_6: 2007] sec-battery samsung_mobile_device:battery: sec_battery_prepare: End
+<7>[  807.569071]  [1:   binder:440_6: 2007] [@]is_sensor_suspend
+<7>[  807.569112]  [1:   binder:440_6: 2007] [@]is_sensor_suspend
+<7>[  807.569147]  [1:   binder:440_6: 2007] [@]is_sensor_suspend
+<7>[  807.569178]  [1:   binder:440_6: 2007] [@]is_sensor_suspend
+<7>[  807.569210]  [1:   binder:440_6: 2007] [@]is_sensor_suspend
+<6>[  807.570025]  [1:   binder:440_6: 2007] fps_et5xx_pm_suspend: Entry
+<6>[  807.591687]  [1:   binder:440_6: 2007] s2m_rtc_read_hrtime: RTC_MSEC: 0x00
+<6>[  807.591715]  [1:   binder:440_6: 2007] s2mpu12-rtc s2mpu12-rtc: s2m_rtc_read_hrtime: 2026-12-30 11:51(0x08)AM
+<6>[  807.591787]  [1:   binder:440_6: 2007] [dwc3_suspend]
+<6>[  807.591807]  [1:   binder:440_6: 2007] exynos-dwc3 13600000.usb: dwc3_exynos_runtime_resume
+<6>[  807.591848]  [1:   binder:440_6: 2007] exynos-dwc3 13600000.usb: dwc3_exynos_suspend
+<6>[  807.591860]  [1:   binder:440_6: 2007] exynos-dwc3 13600000.usb: exynos RPM Usage Count: 1
+<4>[  807.592196]  [1:   binder:440_6: 2007] [ExyRNG] rng suspend function called
+<6>[  807.596947]  [1:   binder:440_6: 2007] s2mpu12-rtc s2mpu12-rtc: s2m_rtc_set_alarm: 2026-12-30 11:51(0x08)AM
+<6>[  807.600236]  [1:   binder:440_6: 2007] [VIB] Motor Disable
+<6>[  807.600277]  [1:   binder:440_6: 2007] s2mu106_led_suspend(leds-s2mu106)
+<6>[  807.600549]  [1:   binder:440_6: 2007] [ISG5320A_SUB] isg5320a_suspend
+<6>[  807.600569]  [1:   binder:440_6: 2007] [ISG5320A] isg5320a_suspend
+<6>[  807.600674]  [1:   binder:440_6: 2007] wake enabled for irq 285
+<6>[  807.602224]  [1:   binder:440_6: 2007] sma1303 3-001e: sma1303_suspend
+<3>[  807.602381]  [1:   binder:440_6: 2007] s610-radio 14ac0000.fm: fm_radio_suspend: FM suspend ..
+<6>[  807.602412]  [1:   binder:440_6: 2007] is_aud_on AUD_STATUS 0
+<6>[  807.602433]  [1:   binder:440_6: 2007] is_aud_on AUD_STATUS 0
+<6>[  807.602453]  [1:   binder:440_6: 2007] is_aud_on AUD_STATUS 0
+<6>[  807.602745]  [1:   binder:440_6: 2007] exynos_tmu_suspend: TMU suspend w/ cp_state 0
+<6>[  807.602900]  [1:   binder:440_6: 2007] [Exynos][WDT][  INFO]: Watchdog cluster 1 keepalive!, wtcnt = b32b
+<6>[  807.603160]  [1:   binder:440_6: 2007] wlbt: platform_mif_module_suspend: 
+<6>[  807.603194]  [1:   binder:440_6: 2007] wlbt: mxman_suspend: 
+<6>[  807.603210]  [1:   binder:440_6: 2007] wlbt: srvman_suspend_services: 
+<6>[  807.603226]  [1:   binder:440_6: 2007] ieee80211 phy.: wlbt: I: wlan_suspend: Nofity registered functions
+<6>[  807.603239]  [1:   binder:440_6: 2007] ieee80211 phy.: wlbt: I: sap_mlme_notifier: Notifier event received: 2
+<6>[  807.603249]  [1:   binder:440_6: 2007] ieee80211 phy.: wlbt: I: sap_ma_notifier: Notifier event received: 2
+<6>[  807.603262]  [1:   binder:440_6: 2007] ieee80211 phy0: wlbt: I: slsi_hip_service_notifier: Suspend HIP4
+<6>[  807.603282]  [1:   binder:440_6: 2007] wlbt: srvman_suspend_services: OK
+<6>[  807.603296]  [1:   binder:440_6: 2007] wlbt: mxman_suspend: MM_HOST_SUSPEND
+<6>[  807.603312]  [1:   binder:440_6: 2007] wlbt: __mxlogger_generate_sync_record: Get FW time
+<6>[  807.605106]  [1:   binder:440_6: 2007] wlbt: __mxlogger_generate_sync_record: Sample, 807603242498, 1666118127, 1798631466.004771
+<6>[  807.605122]  [1:   binder:440_6: 2007] wlbt: __mxlogger_generate_sync_record: Sync delta 1769807
+<7>[  807.606060]  [1:   binder:440_6: 2007] PM: suspend of devices complete after 39.480 msecs
+<3>[  807.608850]  [1:   binder:440_6: 2007] exynos-devfreq 17000050.devfreq_aud: power domain pd-aud is offed
+<3>[  807.608864]  [1:   binder:440_6: 2007] exynos-devfreq 17000050.devfreq_aud: failed get freq
+<6>[  807.608874]  [1:   binder:440_6: 2007] exynos-devfreq 17000050.devfreq_aud: Suspend_frequency is 0
+<6>[  807.608915]  [1:   binder:440_6: 2007] exynos-devfreq 17000040.devfreq_cam: Suspend_frequency is 650000
+<6>[  807.608947]  [1:   binder:440_6: 2007] exynos-devfreq 17000030.devfreq_disp: Suspend_frequency is 134000
+<6>[  807.609307]  [1:   binder:440_6: 2007] exynos-devfreq 17000020.devfreq_int: Suspend_frequency is 100000
+<6>[  807.610155]  [1:   binder:440_6: 2007] exynos-devfreq 17000010.devfreq_mif: Suspend_frequency is 421000
+<7>[  807.613058]  [1:   binder:440_6: 2007] PM: late suspend of devices complete after 6.966 msecs
+<6>[  807.613083]  [1:   binder:440_6: 2007]  regulator                      use mode always-on     min     max
+<6>[  807.613093]  [1:   binder:440_6: 2007] ------------------------------------------------------------------
+<4>[  807.613110]  [1:   binder:440_6: 2007]  regulator-dummy                  1    0         1    0mV     0mV
+<4>[  807.613167]  [1:   binder:440_6: 2007]  gpio_lcd_rst                     1    0         0    0mV     0mV
+<4>[  807.613192]  [1:   binder:440_6: 2007]  gpio_lcd_bl_en                   1    0         0    0mV     0mV
+<4>[  807.613237]  [1:   binder:440_6: 2007]  vdd_lldo                         1    3         1  900mV  1500mV
+<4>[  807.613263]  [1:   binder:440_6: 2007]  vdd_mldo                         1    3         1 1800mV  2100mV
+<4>[  807.613291]  [1:   binder:440_6: 2007]  vdd_ldo1                         1    3         1  700mV  1300mV
+<4>[  807.613317]  [1:   binder:440_6: 2007]  vdd_ldo2                         1    3         1 1600mV  1950mV
+<4>[  807.613364]  [1:   binder:440_6: 2007]  vdd_ldo5                         1    3         1  700mV  1300mV
+<4>[  807.613439]  [1:   binder:440_6: 2007]  vdd_ldo11                        1    3         1 3300mV  3375mV
+<4>[  807.613463]  [1:   binder:440_6: 2007]  vdd_ldo23                        1    3         1 1800mV  3375mV
+<4>[  807.613495]  [1:   binder:440_6: 2007]  vdd_ldo25                        1    3         1 1800mV  3375mV
+<4>[  807.613523]  [1:   binder:440_6: 2007]  VDD_BTP_3P3                      1    3         0 3300mV  3375mV
+<4>[  807.613550]  [1:   binder:440_6: 2007]  VDD_GRIP_3P0                     1    3         1 3000mV  3000mV
+<4>[  807.613572]  [1:   binder:440_6: 2007]  vdd_ldo28                        1    3         0 1800mV  1800mV
+<4>[  807.613603]  [1:   binder:440_6: 2007]  vdd_ldo30                        1    3         1 1600mV  1950mV
+<4>[  807.613644]  [1:   binder:440_6: 2007]  vdd_aldo1                        1    3         1 1600mV  1950mV
+<4>[  807.613671]  [1:   binder:440_6: 2007]  vdd_aldo2                        1    3         1 1800mV  3375mV
+<6>[  807.619946]  [1:   binder:440_6: 2007] mif: modem_ctrl_set_kerneltime: time = 3066.19595
+<3>[  807.619971]  [1:   binder:440_6: 2007] mif: suspend_cp: s318ap: pda_active:0
+<3>[  807.619986]  [1:   binder:440_6: 2007] mif: modem_suspend: s318ap
+<6>[  807.620168]  [1:   binder:440_6: 2007] nanohub-ipc 11a00000.contexthub: nanohub log to kernel off
+<7>[  807.621571]  [1:   binder:440_6: 2007] PM: noirq suspend of devices complete after 7.028 msecs
+<6>[  807.621584]  [1:   binder:440_6: 2007] Disabling non-boot CPUs ...
+<6>[  807.643767]  [1:    migration/1:   20] set_state_shutdown: mct_tick_stop (cpu1)
+<5>[  807.643898]  [0:   binder:440_6: 2007] CPU1: shutdown
+<6>[  807.643919]  [0:   binder:440_6: 2007] psci: CPU1 killed (polled 0 ms)
+<6>[  807.679541]  [2:    migration/2:   26] set_state_shutdown: mct_tick_stop (cpu2)
+<5>[  807.679663]  [0:   binder:440_6: 2007] CPU2: shutdown
+<6>[  807.679682]  [0:   binder:440_6: 2007] psci: CPU2 killed (polled 0 ms)
+<6>[  807.775408]  [3:    migration/3:   32] set_state_shutdown: mct_tick_stop (cpu3)
+<5>[  807.775527]  [0:   binder:440_6: 2007] CPU3: shutdown
+<6>[  807.775546]  [0:   binder:440_6: 2007] psci: CPU3 killed (polled 0 ms)
+<6>[  807.807201]  [4:    migration/4:   38] set_state_shutdown: mct_tick_stop (cpu4)
+<5>[  807.807325]  [0:   binder:440_6: 2007] CPU4: shutdown
+<6>[  807.807351]  [0:   binder:440_6: 2007] psci: CPU4 killed (polled 0 ms)
+<6>[  807.835061]  [5:    migration/5:   44] set_state_shutdown: mct_tick_stop (cpu5)
+<5>[  807.835131]  [0:   binder:440_6: 2007] CPU5: shutdown
+<6>[  807.835160]  [0:   binder:440_6: 2007] psci: CPU5 killed (polled 0 ms)
+<6>[  807.863067]  [6:    migration/6:   50] set_state_shutdown: mct_tick_stop (cpu6)
+<5>[  807.863133]  [0:   binder:440_6: 2007] CPU6: shutdown
+<6>[  807.863160]  [0:   binder:440_6: 2007] psci: CPU6 killed (polled 0 ms)
+<6>[  807.890912]  [7:    migration/7:   56] set_state_shutdown: mct_tick_stop (cpu7)
+<5>[  807.891029]  [0:   binder:440_6: 2007] CPU7: shutdown
+<6>[  807.891055]  [0:   binder:440_6: 2007] psci: CPU7 killed (polled 0 ms)
+<6>[  807.917575]  [0:   binder:440_6: 2007] set_state_shutdown: mct_tick_stop (cpu0)
+<6>[  807.917575]  [0:   binder:440_6: 2007] [Exynos][WDT][  INFO]: Watchdog cluster 1 keepalive!, wtcnt = b32b
+<6>[  807.917575]  [0:   binder:440_6: 2007] [Exynos][WDT][  INFO]: Watchdog cluster 0 keepalive!, wtcnt = fff5
+<4>[  807.917575]  [0:   binder:440_6: 2007] secdbg_wdd_set_keepalive: wdd_info: 0x0000000032ca8950
+<6>[  807.917575]  [0:   binder:440_6: 2007] Watchdog: secdbg_wdd_set_keepalive RTC 2026-12-30 11:51 UTC
+<6>[  807.917575]  [0:   binder:440_6: 2007] EXYNOS-PM: exynos_pm_syscore_suspend: Enter Suspend scenario. suspend_mode_idx = 8)
+<6>[  807.917575]  [0:   binder:440_6: 2007] EXYNOS-PM: exynos_pm_syscore_suspend: Set Usrdef_int_en for pmic wakeup
+<6>[  807.917575]  [0:   binder:440_6: 2007] EXYNOS-PM: Debug Subsystem:
+<6>[  807.917575]  [0:   binder:440_6: 2007] CP_OUT:	0x0000001a
+<6>[  807.917575]  [0:   binder:440_6: 2007] GNSS_OUT:	0x0000001d
+<6>[  807.917575]  [0:   binder:440_6: 2007] WLBT_OUT:	0x000a0018
+<6>[  807.917575]  [0:   binder:440_6: 2007] MIF_OUT:	0x310665c7
+<6>[  807.917575]  [0:   binder:440_6: 2007] CHUB_STATES:	0x00000010
+<6>[  807.917575]  [0:   binder:440_6: 2007] VGPIO_TX_MONITOR: 0x69000000
+<6>[  807.917575]  [0:   binder:440_6: 2007] EXYNOS-PM:: prev mif_count:21080, apsoc_count:28, seq_early_wakeup_count:0
+<6>[  807.917575]  [0:   binder:440_6: 2007] EXYNOS-FLEXPMU-DBG:    Master       active_since(us ago)    last_rel_time(us ago)       total_req_time(us)                req_count
+<6>[  807.917575]  [0:   binder:440_6: 2007] EXYNOS-FLEXPMU-DBG:  MIF_WLBT :                   496784                  3255936               1520585072                    12847
+<4>[  807.917575]  [0:   binder:440_6: 2007] samsung-pinctrl 11850000.pinctrl: No retention data configured bank with external wakeup interrupt. Wake-up mask will not be set.
+<6>[  807.917575]  [0:   binder:440_6: 2007] EXYNOS-PM:: post mif_count:21185, apsoc_count:29, seq_early_wakeup_count:0
+<6>[  807.917575]  [0:   binder:440_6: 2007] EXYNOS-PM:: MIF down. cur_count: 105, acc_count: 21185
+<6>[  807.917575]  [0:   binder:440_6: 2007] EXYNOS-FLEXPMU-DBG:    Master       active_since(us ago)    last_rel_time(us ago)    req_time_in_sleep(us)                req_count
+<6>[  807.917575]  [0:   binder:440_6: 2007] EXYNOS-FLEXPMU-DBG:    MIF_CP :                        0                  3007056                 70263216                    18793(62)
+<6>[  807.917575]  [0:   binder:440_6: 2007] EXYNOS-FLEXPMU-DBG:  MIF_WLBT :                        0                  3847392                 19380432                    12896(49)
+<6>[  807.917575]  [0:   binder:440_6: 2007] EXYNOS-PM: Debug Subsystem:
+<6>[  807.917575]  [0:   binder:440_6: 2007] CP_OUT:	0x0000001a
+<6>[  807.917575]  [0:   binder:440_6: 2007] GNSS_OUT:	0x0000001d
+<6>[  807.917575]  [0:   binder:440_6: 2007] WLBT_OUT:	0x0000001d
+<6>[  807.917575]  [0:   binder:440_6: 2007] MIF_OUT:	0x300665c7
+<6>[  807.917575]  [0:   binder:440_6: 2007] CHUB_STATES:	0x00000010
+<6>[  807.917575]  [0:   binder:440_6: 2007] VGPIO_TX_MONITOR: 0x49000000
+<6>[  807.917575]  [0:   binder:440_6: 2007] WAKEUP_STAT:
+<6>[  807.917575]  [0:   binder:440_6: 2007] 0x00000000
+<6>[  807.917575]  [0:   binder:440_6: 2007] 0x00000002
+<6>[  807.917575]  [0:   binder:440_6: 2007] EINT_PEND: 
+<6>[  807.917575]  [0:   binder:440_6: 2007] 0x00 
+<6>[  807.917575]  [0:   binder:440_6: 2007] 0x00 
+<6>[  807.917575]  [0:   binder:440_6: 2007] Resume caused by wakeup source: PMIC_IRQ
+<6>[  807.917575]  [0:   binder:440_6: 2007] EXYNOS-PM: Resume caused by wakeup1_stat 0x00000000
+<6>[  807.917575]  [0:   binder:440_6: 2007] EXYNOS-PM: Resume caused by wakeup2_stat 0x00000002
+<6>[  807.917575]  [0:   binder:440_6: 2007] [Exynos][WDT][  INFO]: Watchdog cluster 0 stop done, WTCON = 18000
+<6>[  807.917575]  [0:   binder:440_6: 2007] [Exynos][WDT][  INFO]: NONCPU_INT_EN set true done, val = 4, mask = 0
+<6>[  807.917575]  [0:   binder:440_6: 2007] [Exynos][WDT][  INFO]: NONCPU_OUT set true done, val = e88, en= 1
+<6>[  807.917575]  [0:   binder:440_6: 2007] [Exynos][WDT][  INFO]: watchdog enabled, con: 0x00115c39, dat: 0x0000fff5, cnt: 0x0000fff5
+<6>[  807.917575]  [0:   binder:440_6: 2007] set_state_resume: mct_tick_stop(cpu0)
+<6>[  807.917575]  [0:   binder:440_6: 2007] set_state_shutdown: mct_tick_stop (cpu0)
+<6>[  807.918015]  [0:   binder:440_6: 2007] Enabling non-boot CPUs ...
+<6>[  807.918462]  [1:      swapper/1:    0] Detected VIPT I-cache on CPU1
+<6>[  807.918542]  [1:      swapper/1:    0] set_state_shutdown: mct_tick_stop (cpu1)
+<6>[  807.918570]  [1:      swapper/1:    0] set_state_shutdown: mct_tick_stop (cpu1)
+<6>[  807.918614]  [1:      swapper/1:    0] CPU1: Booted secondary processor 0x0000000100 [0x410fd051]
+<6>[  807.919674]  [0:   binder:440_6: 2007] CPU1 is up
+<6>[  807.920221]  [2:      swapper/2:    0] Detected VIPT I-cache on CPU2
+<6>[  807.920287]  [2:      swapper/2:    0] set_state_shutdown: mct_tick_stop (cpu2)
+<6>[  807.920304]  [2:      swapper/2:    0] set_state_shutdown: mct_tick_stop (cpu2)
+<6>[  807.920340]  [2:      swapper/2:    0] CPU2: Booted secondary processor 0x0000000200 [0x410fd051]
+<6>[  807.921285]  [1:   binder:440_6: 2007] CPU2 is up
+<6>[  807.921778]  [3:      swapper/3:    0] Detected VIPT I-cache on CPU3
+<6>[  807.921838]  [3:      swapper/3:    0] set_state_shutdown: mct_tick_stop (cpu3)
+<6>[  807.921852]  [3:      swapper/3:    0] set_state_shutdown: mct_tick_stop (cpu3)
+<6>[  807.921887]  [3:      swapper/3:    0] CPU3: Booted secondary processor 0x0000000300 [0x410fd051]
+<6>[  807.922865]  [1:   binder:440_6: 2007] CPU3 is up
+<6>[  807.923502]  [4:      swapper/4:    0] Detected VIPT I-cache on CPU4
+<6>[  807.923607]  [4:      swapper/4:    0] set_state_shutdown: mct_tick_stop (cpu4)
+<6>[  807.923623]  [4:      swapper/4:    0] set_state_shutdown: mct_tick_stop (cpu4)
+<6>[  807.923673]  [4:      swapper/4:    0] CPU4: Booted secondary processor 0x0000010000 [0x410fd051]
+<6>[  807.924418]  [4:        cpuhp/4:   36] exynos_acme: CPUFREQ domain1 registered
+<6>[  807.925025]  [2:   binder:440_6: 2007] CPU4 is up
+<6>[  807.925391]  [5:      swapper/5:    0] Detected VIPT I-cache on CPU5
+<6>[  807.925444]  [5:      swapper/5:    0] set_state_shutdown: mct_tick_stop (cpu5)
+<6>[  807.925459]  [5:      swapper/5:    0] set_state_shutdown: mct_tick_stop (cpu5)
+<6>[  807.925498]  [5:      swapper/5:    0] CPU5: Booted secondary processor 0x0000010100 [0x410fd051]
+<6>[  807.926633]  [1:   binder:440_6: 2007] CPU5 is up
+<6>[  807.927002]  [6:      swapper/6:    0] Detected VIPT I-cache on CPU6
+<6>[  807.927066]  [6:      swapper/6:    0] set_state_shutdown: mct_tick_stop (cpu6)
+<6>[  807.927083]  [6:      swapper/6:    0] set_state_shutdown: mct_tick_stop (cpu6)
+<6>[  807.927115]  [6:      swapper/6:    0] CPU6: Booted secondary processor 0x0000010200 [0x410fd051]
+<6>[  807.928234]  [3:   binder:440_6: 2007] CPU6 is up
+<6>[  807.928627]  [7:      swapper/7:    0] Detected VIPT I-cache on CPU7
+<6>[  807.928682]  [7:      swapper/7:    0] set_state_shutdown: mct_tick_stop (cpu7)
+<6>[  807.928700]  [7:      swapper/7:    0] set_state_shutdown: mct_tick_stop (cpu7)
+<6>[  807.928735]  [7:      swapper/7:    0] CPU7: Booted secondary processor 0x0000010300 [0x410fd051]
+<6>[  807.930124]  [2:   binder:440_6: 2007] CPU7 is up
+<6>[  807.931354]  [2:   binder:440_6: 2007] usi_v2 11c22000.usi: usi_v2_resume_noirq mode:2
+<6>[  807.931465]  [2:   binder:440_6: 2007] exynos5-hsi2c 138a0000.hsi2c: exynos5_i2c_set_timing IPCLK = 199875000 OP_CLK = 400000 DIV = 33 Timing FS1 = 0x1F0FF00 TIMING FS2 = 0x30003E0 TIMING FS3 = 0x210000
+<6>[  807.931512]  [2:   binder:440_6: 2007] exynos5-hsi2c 138a0000.hsi2c: exynos5_i2c_set_timing IPCLK = 199875000 OP_CLK = 1000000 DIV = 13 Timing FS1(FS+) = 0x1F0FF00 TIMING FS2(FS+) = 0x30003F0 TIMING FS3(FS+) = 0xD0000
+<6>[  807.931590]  [2:   binder:440_6: 2007] exynos5-hsi2c 138b0000.hsi2c: exynos5_i2c_set_timing IPCLK = 199875000 OP_CLK = 400000 DIV = 33 Timing FS1 = 0x1F0FF00 TIMING FS2 = 0x30003E0 TIMING FS3 = 0x210000
+<6>[  807.931636]  [2:   binder:440_6: 2007] exynos5-hsi2c 138b0000.hsi2c: exynos5_i2c_set_timing IPCLK = 199875000 OP_CLK = 1000000 DIV = 13 Timing FS1(FS+) = 0x1F0FF00 TIMING FS2(FS+) = 0x30003F0 TIMING FS3(FS+) = 0xD0000
+<6>[  807.931705]  [2:   binder:440_6: 2007] exynos5-hsi2c 138c0000.hsi2c: exynos5_i2c_set_timing IPCLK = 199875000 OP_CLK = 400000 DIV = 33 Timing FS1 = 0x1F0FF00 TIMING FS2 = 0x30003E0 TIMING FS3 = 0x210000
+<6>[  807.932543]  [2:   binder:440_6: 2007] nanohub-ipc 11a00000.contexthub: nanohub log to kernel on
+<6>[  807.932555]  [2:   binder:440_6: 2007] contexthub_alive_noirq start
+<6>[  807.933570]  [2:   binder:440_6: 2007] contexthub_alive_noirq end
+<6>[  807.933765]  [2:   binder:440_6: 2007] mif: modem_ctrl_set_kerneltime: time = 3066.333604
+<3>[  807.933781]  [2:   binder:440_6: 2007] mif: resume_cp: s318ap: pda_active:1
+<3>[  807.933792]  [2:   binder:440_6: 2007] mif: modem_resume: s318ap
+<7>[  807.936751]  [2:   binder:440_6: 2007] PM: noirq resume of devices complete after 6.479 msecs
+<6>[  807.939442]  [2:   binder:440_6: 2007] exynos-devfreq 17000010.devfreq_mif: Resume frequency is 421000
+<6>[  807.939599]  [3:  kworker/u16:8:  955] s2mpu12_irq_work_func: master pmic interrupt(0x00, 0x04, 0x00, 0x00, 0x00, 0x00)
+<6>[  807.939613]  [0:irq/199-s2mpu12:   82] s2mpu12-rtc s2mpu12-rtc: s2m_rtc_alarm_irq:irq(180)
+<6>[  807.940366]  [2:   binder:440_6: 2007] exynos-devfreq 17000020.devfreq_int: Resume frequency is 100000
+<6>[  807.940620]  [2:   binder:440_6: 2007] exynos-devfreq 17000030.devfreq_disp: Resume frequency is 134000
+<6>[  807.940657]  [2:   binder:440_6: 2007] exynos-devfreq 17000040.devfreq_cam: Resume frequency is 650000
+<6>[  807.940699]  [2:   binder:440_6: 2007] exynos-devfreq 17000050.devfreq_aud: Resume frequency is 259000
+<7>[  807.942409]  [2:   binder:440_6: 2007] PM: early resume of devices complete after 5.341 msecs
+<6>[  807.943142]  [2:   binder:440_6: 2007] wlbt: platform_mif_module_resume: 
+<6>[  807.943173]  [2:   binder:440_6: 2007] wlbt: platform_mif_resume: Clear WLBT_ACTIVE_CLR flag
+<6>[  807.943211]  [2:   binder:440_6: 2007] wlbt: mxman_resume: 
+<6>[  807.943231]  [2:   binder:440_6: 2007] wlbt: mxman_resume: MM_HOST_RESUME
+<6>[  807.943249]  [2:   binder:440_6: 2007] wlbt: __mxlogger_generate_sync_record: Get FW time
+<6>[  807.946409]  [2:   binder:440_6: 2007] wlbt: __mxlogger_generate_sync_record: Sample, 807944723729, 1686137780, 1798631466.346252
+<6>[  807.946428]  [2:   binder:440_6: 2007] wlbt: __mxlogger_generate_sync_record: Sync delta 3134500
+<6>[  807.946447]  [2:   binder:440_6: 2007] wlbt: srvman_resume_services: 
+<6>[  807.946464]  [2:   binder:440_6: 2007] ieee80211 phy.: wlbt: I: wlan_resume: Nofity registered functions
+<6>[  807.946476]  [2:   binder:440_6: 2007] ieee80211 phy.: wlbt: I: sap_mlme_notifier: Notifier event received: 3
+<6>[  807.946487]  [2:   binder:440_6: 2007] ieee80211 phy.: wlbt: I: sap_ma_notifier: Notifier event received: 3
+<6>[  807.946500]  [2:   binder:440_6: 2007] ieee80211 phy0: wlbt: I: slsi_hip_service_notifier: Resume HIP4
+<6>[  807.946518]  [2:   binder:440_6: 2007] wlbt: srvman_resume_services: OK
+<6>[  807.946666]  [2:   binder:440_6: 2007] [Exynos][WDT][  INFO]: Watchdog cluster 1 stop done, WTCON = 18000
+<6>[  807.946689]  [2:   binder:440_6: 2007] [Exynos][WDT][  INFO]: NONCPU_OUT set true done, val = e88, en= 1
+<6>[  807.946706]  [2:   binder:440_6: 2007] [Exynos][WDT][  INFO]: watchdog enabled, con: 0x00115c3c, dat: 0x0000b32b, cnt: 0x0000b32b
+<6>[  807.946718]  [2:   binder:440_6: 2007] [Exynos][WDT][  INFO]: windowed_wd enabled, wtmincnt: 0x00016656
+<6>[  807.947397]  [2:   binder:440_6: 2007] exynos_acpm_tmu_set_resume: acpm irq 0 cold cnt 0 stat 1
+<6>[  807.947415]  [2:   binder:440_6: 2007] exynos-tmu 10070000.LITTLE0: Sensor number = 1
+<6>[  807.947521]  [2:   binder:440_6: 2007] exynos_tmu_resume: thermal zone 0 temp 10 stat 1
+<6>[  807.947543]  [2:   binder:440_6: 2007] exynos-tmu 10070000.LITTLE1: Sensor number = 2
+<6>[  807.947630]  [2:   binder:440_6: 2007] exynos_tmu_resume: thermal zone 1 temp 10 stat 1
+<6>[  807.947669]  [2:   binder:440_6: 2007] exynos-tmu 10070000.G3D: Sensor number = 3
+<6>[  807.947769]  [2:   binder:440_6: 2007] exynos_tmu_resume: thermal zone 2 temp 10 stat 1
+<6>[  807.947780]  [2:   binder:440_6: 2007] exynos_tmu_resume: TMU resume complete
+<3>[  807.947802]  [2:   binder:440_6: 2007] s610-radio 14ac0000.fm: fm_radio_resume: FM resume ..
+<6>[  807.947863]  [2:   binder:440_6: 2007] [sec_input] gpio_keys_gpio_report_event: 114 (0/0)
+<6>[  807.947932]  [2:   binder:440_6: 2007] [sec_input] gpio_keys_gpio_report_event: 115 (0/0)
+<6>[  807.948231]  [2:    kworker/2:0: 6418] sma1303 3-001e: sma1303_resume
+<6>[  807.949314]  [2:   binder:440_6: 2007] wake disabled for irq 285
+<6>[  807.949376]  [2:   binder:440_6: 2007] [ISG5320A] isg5320a_resume
+<6>[  807.949396]  [2:   binder:440_6: 2007] [ISG5320A_SUB] isg5320a_resume
+<6>[  807.949610]  [2:   binder:440_6: 2007] s2mu106_led_resume
+<6>[  807.949791]  [2:   binder:440_6: 2007] phy_exynos_usbdrd 135d0000.phy: exynos_usbdrd_phy_resume
+<6>[  807.949803]  [2:   binder:440_6: 2007] phy_exynos_usbdrd 135d0000.phy: USB wasn't connected
+<4>[  807.949909]  [2:   binder:440_6: 2007] [ExyRNG] rng resume function called
+<6>[  807.950124]  [2:   binder:440_6: 2007] exynos-dwc3 13600000.usb: dwc3_exynos_resume
+<6>[  807.950137]  [2:   binder:440_6: 2007] exynos-dwc3 13600000.usb: exynos RPM Usage Count: 1
+<6>[  807.950169]  [2:   binder:440_6: 2007] [dwc3_resume]
+<6>[  807.951656]  [2:   binder:440_6: 2007] s2m_rtc_read_hrtime: RTC_MSEC: 0x04
+<6>[  807.951675]  [2:   binder:440_6: 2007] s2mpu12-rtc s2mpu12-rtc: s2m_rtc_read_hrtime: 2026-12-30 11:51(0x08)AM
+<6>[  807.952327]  [2:   binder:440_6: 2007] fps_et5xx_pm_resume: Entry
+<7>[  807.952594]  [2:   binder:440_6: 2007] [@]is_sensor_resume
+<7>[  807.952613]  [2:   binder:440_6: 2007] [@]is_sensor_resume
+<7>[  807.952634]  [2:   binder:440_6: 2007] [@]is_sensor_resume
+<7>[  807.952653]  [2:   binder:440_6: 2007] [@]is_sensor_resume
+<7>[  807.952672]  [2:   binder:440_6: 2007] [@]is_sensor_resume
+<7>[  807.954053]  [2:   binder:440_6: 2007] PM: resume of devices complete after 11.621 msecs
+<6>[  807.957051]  [2:   binder:440_6: 2007] sec-battery samsung_mobile_device:battery: sec_battery_complete: Start
+<6>[  807.957205]  [2:   binder:440_6: 2007] sec-battery samsung_mobile_device:battery: sec_battery_complete: End
+<6>[  807.957310]  [2:   binder:440_6: 2007] contexthub_complete irq disabled
+<6>[  807.957326]  [2:   binder:440_6: 2007] contexthub_alive_noirq start
+<6>[  807.958338]  [2:   binder:440_6: 2007] contexthub_alive_noirq end
+<6>[  807.958352]  [2:   binder:440_6: 2007] [SSP]           ssp_resume( 810): 
+<7>[  807.958880]  [2:   binder:440_6: 2007] PM: Finishing wakeup.
+<6>[  807.958891]  [2:   binder:440_6: 2007] OOM killer enabled.
+<6>[  807.958900]  [0:           SINR:  928] Restarting tasks ... 
+<6>[  807.962787]  [0:           SINR:  928] drb: misc_poll: poll done by SINR (0)
+<12>[  807.965501]  [4:android.hardwar:  685] healthd: battery l=47 v=3830 t=26.9 h=2 st=3 c=-164 fc=5000000 chg=
+<4>[  807.966990]  [2:   binder:440_6: 2007] done.
+<6>[  807.967036]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> rcu_pm_notify call +
+<6>[  807.967048]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> rcu_pm_notify call -
+<6>[  807.967065]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> cpu_hotplug_pm_callback call +
+<6>[  807.967078]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> cpu_hotplug_pm_callback call -
+<6>[  807.967091]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> exynos_cpuhp_pm_notifier call +
+<6>[  807.967106]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> exynos_cpuhp_pm_notifier call -
+<6>[  807.967123]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> hungtask_pm_notify call +
+<6>[  807.967134]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> hungtask_pm_notify call -
+<6>[  807.967149]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> thermal_pm_notify call +
+<6>[  807.967617]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> thermal_pm_notify call -
+<6>[  807.967643]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> wg_pm_notification call +
+<6>[  807.967655]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> wg_pm_notification call -
+<6>[  807.967670]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> dwc3_otg_pm_notifier call +
+<6>[  807.967680]  [2:   binder:440_6: 2007] dwc3_otg_pm_notifier post suspend
+<6>[  807.967691]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> dwc3_otg_pm_notifier call -
+<6>[  807.967705]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> exynos_cpufreq_pm_notifier call +
+<6>[  807.967771]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> exynos_cpufreq_pm_notifier call -
+<6>[  807.967786]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> mmc_pm_notify call +
+<6>[  807.967869]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> mmc_pm_notify call -
+<6>[  807.967885]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> mmc_pm_notify call +
+<3>[  807.967922]  [2:    kworker/2:0: 6418] mmc1: no detect irq, skipping mmc_rescan
+<6>[  807.967952]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> mmc_pm_notify call -
+<6>[  807.967969]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> abox_pm_notifier call +
+<6>[  807.967981]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> abox_pm_notifier call -
+<6>[  807.967995]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> wakeup_reason_pm_event call +
+<6>[  807.968005]  [2:   binder:440_6: 2007] Resume cause unknown
+<6>[  807.968017]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> wakeup_reason_pm_event call -
+<6>[  807.968031]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> mmc_rpmb_pm_notifier call +
+<6>[  807.968043]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> mmc_rpmb_pm_notifier call -
+<6>[  807.968058]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> suspend_resume_pm_event call +
+<6>[  807.968071]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> suspend_resume_pm_event call -
+<6>[  807.968086]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> idletimer_resume call +
+<6>[  807.968482]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> idletimer_resume call -
+<6>[  807.968508]  [2:   binder:440_6: 2007] PM: suspend exit 2026-12-30 11:51 UTC
+<6>[  807.973778]  [4:   kworker/4:2H:  640] mmc_host mmc0: Bus speed (slot 0) = 24984375Hz (slot req 400000Hz, actual 390380HZ div = 32)
+<6>[  807.978891]  [3:  kworker/u16:8:  955] s2mu106_temperature_compensation: socni updated - SOC_M(4716), SOC_R(4730)
+<6>[  807.995677]  [2:  kworker/u16:8:  955] sec-battery samsung_mobile_device:battery: sec_bat_cisd_check: [CISD] CAP_NOM 0mAh
+<12>[  807.997930]  [2:android.hardwar:  685] healthd: battery l=47 v=3830 t=26.9 h=2 st=3 c=-164 fc=5000000 chg=
+<6>[  807.998843]  [4:  kworker/u16:8:  955] Skip monitor work(29, Vnow:3830(mV), SoC:47(%), Tbat:269(0.1'C))
+<6>[  808.007812]  [4:   kworker/4:2H:  640] mmc_host mmc0: Bus speed (slot 0) = 49968750Hz (slot req 52000000Hz, actual 49968750HZ div = 0)
+<6>[  808.007959]  [4:   kworker/4:2H:  640] mmc_host mmc0: Bus speed (slot 0) = 199875000Hz (slot req 200000000Hz, actual 199875000HZ div = 0)
+<6>[  808.070741]  [2:   binder:440_6: 2007] active wakeup source: mmc1_detect
+<6>[  808.070766]  [2:   binder:440_6: 2007] active wakeup source: rtc-s2mp
+<6>[  808.477996]  [2:   binder:440_6: 2007] PM: suspend entry 2026-12-30 11:51 UTC
+<6>[  808.478011]  [2:   binder:440_6: 2007] PM: Syncing filesystems ... done.
+<7>[  808.482981]  [2:   binder:440_6: 2007] PM: Preparing system for sleep (deep)
+<6>[  808.482996]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> rcu_pm_notify call +
+<6>[  808.483003]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> rcu_pm_notify call -
+<6>[  808.483011]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> cpu_hotplug_pm_callback call +
+<6>[  808.483018]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> cpu_hotplug_pm_callback call -
+<6>[  808.483025]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> exynos_cpuhp_pm_notifier call +
+<6>[  808.483031]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> exynos_cpuhp_pm_notifier call -
+<6>[  808.483039]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> hungtask_pm_notify call +
+<6>[  808.483045]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> hungtask_pm_notify call -
+<6>[  808.483054]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> thermal_pm_notify call +
+<6>[  808.483060]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> thermal_pm_notify call -
+<6>[  808.483068]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> wg_pm_notification call +
+<6>[  808.483074]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> wg_pm_notification call -
+<6>[  808.483082]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> dwc3_otg_pm_notifier call +
+<6>[  808.483087]  [2:   binder:440_6: 2007] dwc3_otg_pm_notifier suspend prepare
+<6>[  808.483092]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> dwc3_otg_pm_notifier call -
+<6>[  808.483100]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> exynos_cpufreq_pm_notifier call +
+<6>[  808.485024]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> exynos_cpufreq_pm_notifier call -
+<6>[  808.485048]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> mmc_pm_notify call +
+<6>[  808.485063]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> mmc_pm_notify call -
+<6>[  808.485074]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> mmc_pm_notify call +
+<6>[  808.485087]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> mmc_pm_notify call -
+<6>[  808.485102]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> abox_pm_notifier call +
+<6>[  808.485125]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> abox_pm_notifier call -
+<6>[  808.485141]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> wakeup_reason_pm_event call +
+<6>[  808.485155]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> wakeup_reason_pm_event call -
+<6>[  808.485169]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> mmc_rpmb_pm_notifier call +
+<6>[  808.485183]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> mmc_rpmb_pm_notifier call -
+<6>[  808.485198]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> suspend_resume_pm_event call +
+<6>[  808.485210]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> suspend_resume_pm_event call -
+<6>[  808.485226]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> idletimer_resume call +
+<6>[  808.485238]  [2:   binder:440_6: 2007] [Exynos][DSS][  INFO]: debug-snapshot:  -> idletimer_resume call -
+<6>[  808.485254]  [0:           SINR:  928] Freezing user space processes ... 
+<6>[  808.487410]  [0:           SINR:  928] drb: misc_poll: poll done by SINR (0)
+<4>[  808.493813]  [2:   binder:440_6: 2007] (elapsed 0.008 seconds) done.
+<6>[  808.493844]  [2:   binder:440_6: 2007] OOM killer disabled.
+<6>[  808.493854]  [2:   binder:440_6: 2007] Freezing remaining freezable tasks ... (elapsed 0.005 seconds) done.
+<7>[  808.499104]  [2:   binder:440_6: 2007] PM: Suspending system (deep)
+<4>[  808.499119]  [2:   binder:440_6: 2007] Suspending console(s) (use no_console_suspend to debug)
+<6>[  808.499414]  [2:   binder:440_6: 2007] contexthub_prepare
+<6>[  808.499426]  [2:   binder:440_6: 2007] [SSP]          ssp_suspend( 793): 
+<6>[  808.499510]  [2:   binder:440_6: 2007] sec-battery samsung_mobile_device:battery: sec_battery_prepare: Start
+<6>[  808.499532]  [2:   binder:440_6: 2007] sec-battery samsung_mobile_device:battery: sec_battery_prepare: End
+<7>[  808.504442]  [2:   binder:440_6: 2007] [@]is_sensor_suspend
+<7>[  808.504492]  [2:   binder:440_6: 2007] [@]is_sensor_suspend
+<7>[  808.504525]  [2:   binder:440_6: 2007] [@]is_sensor_suspend
+<7>[  808.504557]  [2:   binder:440_6: 2007] [@]is_sensor_suspend
+<7>[  808.504589]  [2:   binder:440_6: 2007] [@]is_sensor_suspend
+<6>[  808.505350]  [2:   binder:440_6: 2007] fps_et5xx_pm_suspend: Entry
+<6>[  808.527955]  [0:   binder:440_6: 2007] s2m_rtc_read_hrtime: RTC_MSEC: 0x3D
+<6>[  808.527986]  [0:   binder:440_6: 2007] s2mpu12-rtc s2mpu12-rtc: s2m_rtc_read_hrtime: 2026-12-30 11:51(0x08)AM
+<6>[  808.528060]  [0:   binder:440_6: 2007] [dwc3_suspend]
+<6>[  808.528089]  [0:   binder:440_6: 2007] exynos-dwc3 13600000.usb: dwc3_exynos_suspend
+<6>[  808.528100]  [0:   binder:440_6: 2007] exynos-dwc3 13600000.usb: exynos RPM Usage Count: 1
+<4>[  808.528399]  [0:   binder:440_6: 2007] [ExyRNG] rng suspend function called
+<6>[  808.532803]  [0:   binder:440_6: 2007] s2mpu12-rtc s2mpu12-rtc: s2m_rtc_set_alarm: 2026-12-30 11:53(0x08)AM
+<6>[  808.536115]  [0:   binder:440_6: 2007] [VIB] Motor Disable
+<6>[  808.536158]  [0:   binder:440_6: 2007] s2mu106_led_suspend(leds-s2mu106)
+<6>[  808.536414]  [0:   binder:440_6: 2007] [ISG5320A_SUB] isg5320a_suspend
+<6>[  808.536434]  [0:   binder:440_6: 2007] [ISG5320A] isg5320a_suspend
+<6>[  808.536537]  [0:   binder:440_6: 2007] wake enabled for irq 285
+<6>[  808.537975]  [0:   binder:440_6: 2007] sma1303 3-001e: sma1303_suspend
+<3>[  808.538137]  [0:   binder:440_6: 2007] s610-radio 14ac0000.fm: fm_radio_suspend: FM suspend ..
+<6>[  808.538170]  [0:   binder:440_6: 2007] is_aud_on AUD_STATUS 0
+<6>[  808.538190]  [0:   binder:440_6: 2007] is_aud_on AUD_STATUS 0
+<6>[  808.538211]  [0:   binder:440_6: 2007] is_aud_on AUD_STATUS 0
+<6>[  808.538531]  [0:   binder:440_6: 2007] exynos_tmu_suspend: TMU suspend w/ cp_state 0
+<6>[  808.538850]  [0:   binder:440_6: 2007] [Exynos][WDT][  INFO]: Watchdog cluster 1 keepalive!, wtcnt = b32b
+<6>[  808.539044]  [0:   binder:440_6: 2007] wlbt: platform_mif_module_suspend: 
+<6>[  808.539082]  [0:   binder:440_6: 2007] wlbt: mxman_suspend: 
+<6>[  808.539100]  [0:   binder:440_6: 2007] wlbt: srvman_suspend_services: 
+<6>[  808.539117]  [0:   binder:440_6: 2007] ieee80211 phy.: wlbt: I: wlan_suspend: Nofity registered functions
+<6>[  808.539129]  [0:   binder:440_6: 2007] ieee80211 phy.: wlbt: I: sap_mlme_notifier: Notifier event received: 2
+<6>[  808.539140]  [0:   binder:440_6: 2007] ieee80211 phy.: wlbt: I: sap_ma_notifier: Notifier event received: 2
+<6>[  808.539155]  [0:   binder:440_6: 2007] ieee80211 phy0: wlbt: I: slsi_hip_service_notifier: Suspend HIP4
+<6>[  808.539175]  [0:   binder:440_6: 2007] wlbt: srvman_suspend_services: OK
+<6>[  808.539192]  [0:   binder:440_6: 2007] wlbt: mxman_suspend: MM_HOST_SUSPEND
+<6>[  808.539209]  [0:   binder:440_6: 2007] wlbt: __mxlogger_generate_sync_record: Get FW time
+<6>[  808.542260]  [0:   binder:440_6: 2007] wlbt: __mxlogger_generate_sync_record: Sample, 808540573113, 1686733641, 1798631486.632039
+<6>[  808.542278]  [0:   binder:440_6: 2007] wlbt: __mxlogger_generate_sync_record: Sync delta 3022462
+<7>[  808.543139]  [0:   binder:440_6: 2007] PM: suspend of devices complete after 41.056 msecs
+<3>[  808.546024]  [0:   binder:440_6: 2007] exynos-devfreq 17000050.devfreq_aud: power domain pd-aud is offed
+<3>[  808.546046]  [0:   binder:440_6: 2007] exynos-devfreq 17000050.devfreq_aud: failed get freq
+<6>[  808.546060]  [0:   binder:440_6: 2007] exynos-devfreq 17000050.devfreq_aud: Suspend_frequency is 0
+<6>[  808.546102]  [0:   binder:440_6: 2007] exynos-devfreq 17000040.devfreq_cam: Suspend_frequency is 650000
+<6>[  808.546137]  [0:   binder:440_6: 2007] exynos-devfreq 17000030.devfreq_disp: Suspend_frequency is 134000
+<6>[  808.546467]  [0:   binder:440_6: 2007] exynos-devfreq 17000020.devfreq_int: Suspend_frequency is 100000
+<6>[  808.547360]  [0:   binder:440_6: 2007] exynos-devfreq 17000010.devfreq_mif: Suspend_frequency is 421000
+<7>[  808.550320]  [0:   binder:440_6: 2007] PM: late suspend of devices complete after 7.149 msecs
+<6>[  808.550345]  [0:   binder:440_6: 2007]  regulator                      use mode always-on     min     max
+<6>[  808.550356]  [0:   binder:440_6: 2007] ------------------------------------------------------------------
+<4>[  808.550375]  [0:   binder:440_6: 2007]  regulator-dummy                  1    0         1    0mV     0mV
+<4>[  808.550430]  [0:   binder:440_6: 2007]  gpio_lcd_rst                     1    0         0    0mV     0mV
+<4>[  808.550458]  [0:   binder:440_6: 2007]  gpio_lcd_bl_en                   1    0         0    0mV     0mV
+<4>[  808.550507]  [0:   binder:440_6: 2007]  vdd_lldo                         1    3         1  900mV  1500mV
+<4>[  808.550529]  [0:   binder:440_6: 2007]  vdd_mldo                         1    3         1 1800mV  2100mV
+<4>[  808.550553]  [0:   binder:440_6: 2007]  vdd_ldo1                         1    3         1  700mV  1300mV
+<4>[  808.550580]  [0:   binder:440_6: 2007]  vdd_ldo2                         1    3         1 1600mV  1950mV
+<4>[  808.550626]  [0:   binder:440_6: 2007]  vdd_ldo5                         1    3         1  700mV  1300mV
+<4>[  808.550702]  [0:   binder:440_6: 2007]  vdd_ldo11                        1    3         1 3300mV  3375mV
+<4>[  808.550732]  [0:   binder:440_6: 2007]  vdd_ldo23                        1    3         1 1800mV  3375mV
+<4>[  808.550770]  [0:   binder:440_6: 2007]  vdd_ldo25                        1    3         1 1800mV  3375mV
+<4>[  808.550800]  [0:   binder:440_6: 2007]  VDD_BTP_3P3                      1    3         0 3300mV  3375mV
+<4>[  808.550827]  [0:   binder:440_6: 2007]  VDD_GRIP_3P0                     1    3         1 3000mV  3000mV
+<4>[  808.550854]  [0:   binder:440_6: 2007]  vdd_ldo28                        1    3         0 1800mV  1800mV
+<4>[  808.550887]  [0:   binder:440_6: 2007]  vdd_ldo30                        1    3         1 1600mV  1950mV
+<4>[  808.550935]  [0:   binder:440_6: 2007]  vdd_aldo1                        1    3         1 1600mV  1950mV
+<4>[  808.550958]  [0:   binder:440_6: 2007]  vdd_aldo2                        1    3         1 1800mV  3375mV
+<6>[  808.557255]  [3:   binder:440_6: 2007] mif: modem_ctrl_set_kerneltime: time = 3086.647012
+<3>[  808.557291]  [3:   binder:440_6: 2007] mif: suspend_cp: s318ap: pda_active:0
+<3>[  808.557306]  [3:   binder:440_6: 2007] mif: modem_suspend: s318ap
+<6>[  808.557494]  [3:   binder:440_6: 2007] nanohub-ipc 11a00000.contexthub: nanohub log to kernel off
+<7>[  808.559219]  [3:   binder:440_6: 2007] PM: noirq suspend of devices complete after 7.384 msecs
+<6>[  808.559235]  [3:   binder:440_6: 2007] Disabling non-boot CPUs ...
+<6>[  808.583277]  [1:    migration/1:   20] set_state_shutdown: mct_tick_stop (cpu1)
+<5>[  808.583407]  [3:   binder:440_6: 2007] CPU1: shutdown
+<6>[  808.583425]  [3:   binder:440_6: 2007] psci: CPU1 killed (polled 0 ms)
+<6>[  808.619218]  [2:    migration/2:   26] set_state_shutdown: mct_tick_stop (cpu2)
+<5>[  808.619354]  [3:   binder:440_6: 2007] CPU2: shutdown
+<6>[  808.619376]  [3:   binder:440_6: 2007] psci: CPU2 killed (polled 0 ms)
+<6>[  808.643133]  [3:    migration/3:   32] set_state_shutdown: mct_tick_stop (cpu3)
+<5>[  808.643252]  [0:   binder:440_6: 2007] CPU3: shutdown
+<6>[  808.643275]  [0:   binder:440_6: 2007] psci: CPU3 killed (polled 0 ms)
+<6>[  808.667133]  [4:    migration/4:   38] set_state_shutdown: mct_tick_stop (cpu4)
+<5>[  808.667217]  [0:   binder:440_6: 2007] CPU4: shutdown
+<6>[  808.667245]  [0:   binder:440_6: 2007] psci: CPU4 killed (polled 0 ms)
+<6>[  808.690676]  [5:    migration/5:   44] set_state_shutdown: mct_tick_stop (cpu5)
+<5>[  808.690746]  [0:   binder:440_6: 2007] CPU5: shutdown
+<6>[  808.690773]  [0:   binder:440_6: 2007] psci: CPU5 killed (polled 0 ms)
+<6>[  808.714674]  [6:    migration/6:   50] set_state_shutdown: mct_tick_stop (cpu6)
+<5>[  808.714738]  [0:   binder:440_6: 2007] CPU6: shutdown
+<6>[  808.714768]  [0:   binder:440_6: 2007] psci: CPU6 killed (polled 0 ms)
+<6>[  808.738564]  [7:    migration/7:   56] set_state_shutdown: mct_tick_stop (cpu7)
+<5>[  808.738708]  [0:   binder:440_6: 2007] CPU7: shutdown
+<6>[  808.738733]  [0:   binder:440_6: 2007] psci: CPU7 killed (polled 0 ms)
+<6>[  808.748025]  [0:   binder:440_6: 2007] set_state_shutdown: mct_tick_stop (cpu0)
+<6>[  808.748025]  [0:   binder:440_6: 2007] [Exynos][WDT][  INFO]: Watchdog cluster 1 keepalive!, wtcnt = b32b
+<6>[  808.748025]  [0:   binder:440_6: 2007] [Exynos][WDT][  INFO]: Watchdog cluster 0 keepalive!, wtcnt = fff5
+<4>[  808.748025]  [0:   binder:440_6: 2007] secdbg_wdd_set_keepalive: wdd_info: 0x0000000032ca8950
+<6>[  808.748025]  [0:   binder:440_6: 2007] Watchdog: secdbg_wdd_set_keepalive RTC 2026-12-30 11:51 UTC
+<6>[  808.748025]  [0:   binder:440_6: 2007] EXYNOS-PM: exynos_pm_syscore_suspend: Enter Suspend scenario. suspend_mode_idx = 8)
+<6>[  808.748025]  [0:   binder:440_6: 2007] EXYNOS-PM: exynos_pm_syscore_suspend: Set Usrdef_int_en for pmic wakeup
+<6>[  808.748025]  [0:   binder:440_6: 2007] EXYNOS-PM: Debug Subsystem:
+<6>[  808.748025]  [0:   binder:440_6: 2007] CP_OUT:	0x000a0018
+<6>[  808.748025]  [0:   binder:440_6: 2007] GNSS_OUT:	0x0000001d
+<6>[  808.748025]  [0:   binder:440_6: 2007] WLBT_OUT:	0x0000001d
+<6>[  808.748025]  [0:   binder:440_6: 2007] MIF_OUT:	0x104665c7
+<6>[  808.748025]  [0:   binder:440_6: 2007] CHUB_STATES:	0x00000010
+<6>[  808.748025]  [0:   binder:440_6: 2007] VGPIO_TX_MONITOR: 0x69000000
+<6>[  808.748025]  [0:   binder:440_6: 2007] EXYNOS-PM:: prev mif_count:21185, apsoc_count:29, seq_early_wakeup_count:0
+<6>[  808.748025]  [0:   binder:440_6: 2007] EXYNOS-FLEXPMU-DBG:    Master       active_since(us ago)    last_rel_time(us ago)       total_req_time(us)                req_count
+<6>[  808.748025]  [0:   binder:440_6: 2007] EXYNOS-FLEXPMU-DBG:    MIF_CP :                   384544                  6018992               1175755744                    18798
+<4>[  808.748025]  [0:   binder:440_6: 2007] samsung-pinctrl 11850000.pinctrl: No retention data configured bank with external wakeup interrupt. Wake-up mask will not be set.
+<6>[  808.748025]  [0:   binder:440_6: 2007] EXYNOS-PM:: post mif_count:21206, apsoc_count:30, seq_early_wakeup_count:0
+<6>[  808.748025]  [0:   binder:440_6: 2007] EXYNOS-PM:: MIF down. cur_count: 21, acc_count: 21206
+<6>[  808.748025]  [0:   binder:440_6: 2007] EXYNOS-FLEXPMU-DBG:    Master       active_since(us ago)    last_rel_time(us ago)    req_time_in_sleep(us)                req_count
+<6>[  808.748025]  [0:   binder:440_6: 2007] EXYNOS-FLEXPMU-DBG:    MIF_CP :                        0                  4105056                 14916208                    18811(13)
+<6>[  808.748025]  [0:   binder:440_6: 2007] EXYNOS-FLEXPMU-DBG:  MIF_WLBT :                        0                    98576                  7455664                    12912(10)
+<6>[  808.748025]  [0:   binder:440_6: 2007] EXYNOS-PM: Debug Subsystem:
+<6>[  808.748025]  [0:   binder:440_6: 2007] CP_OUT:	0x0000001a
+<6>[  808.748025]  [0:   binder:440_6: 2007] GNSS_OUT:	0x0000001d
+<6>[  808.748025]  [0:   binder:440_6: 2007] WLBT_OUT:	0x0000001d
+<6>[  808.748025]  [0:   binder:440_6: 2007] MIF_OUT:	0x100665c7
+<6>[  808.748025]  [0:   binder:440_6: 2007] CHUB_STATES:	0x00000010
+<6>[  808.748025]  [0:   binder:440_6: 2007] VGPIO_TX_MONITOR: 0x49000000
+<6>[  808.748025]  [0:   binder:440_6: 2007] WAKEUP_STAT:
+<6>[  808.748025]  [0:   binder:440_6: 2007] 0x00000400
+<6>[  808.748025]  [0:   binder:440_6: 2007] 0x00000000
+<6>[  808.748025]  [0:   binder:440_6: 2007] EINT_PEND: 
+<6>[  808.748025]  [0:   binder:440_6: 2007] 0x00 
+<6>[  808.748025]  [0:   binder:440_6: 2007] 0x00 
+<6>[  808.748025]  [0:   binder:440_6: 2007] Resume caused by wakeup source: MAILBOX_WLBT2AP
+<6>[  808.748025]  [0:   binder:440_6: 2007] EXYNOS-PM: Resume caused by wakeup1_stat 0x00000400
+<6>[  808.748025]  [0:   binder:440_6: 2007] EXYNOS-PM: Resume caused by wakeup2_stat 0x00000000
+<6>[  808.748025]  [0:   binder:440_6: 2007] [Exynos][WDT][  INFO]: Watchdog cluster 0 stop done, WTCON = 18000
+<6>[  808.748025]  [0:   binder:440_6: 2007] [Exynos][WDT][  INFO]: NONCPU_INT_EN set true done, val = 4, mask = 0
+<6>[  808.748025]  [0:   binder:440_6: 2007] [Exynos][WDT][  INFO]: NONCPU_OUT set true done, val = e88, en= 1
+<6>[  808.748025]  [0:   binder:440_6: 2007] [Exynos][WDT][  INFO]: watchdog enabled, con: 0x00115c39, dat: 0x0000fff5, cnt: 0x0000fff5
+<6>[  808.748025]  [0:   binder:440_6: 2007] set_state_resume: mct_tick_stop(cpu0)
+<6>[  808.748025]  [0:   binder:440_6: 2007] set_state_shutdown: mct_tick_stop (cpu0)
+<6>[  808.748227]  [0:   binder:440_6: 2007] Enabling non-boot CPUs ...
+<6>[  808.748660]  [1:      swapper/1:    0] Detected VIPT I-cache on CPU1
+<6>[  808.748739]  [1:      swapper/1:    0] set_state_shutdown: mct_tick_stop (cpu1)
+<6>[  808.748759]  [1:      swapper/1:    0] set_state_shutdown: mct_tick_stop (cpu1)
+<6>[  808.748808]  [1:      swapper/1:    0] CPU1: Booted secondary processor 0x0000000100 [0x410fd051]
+<6>[  808.750093]  [0:   binder:440_6: 2007] CPU1 is up
+<6>[  808.750694]  [2:      swapper/2:    0] Detected VIPT I-cache on CPU2
+<6>[  808.750757]  [2:      swapper/2:    0] set_state_shutdown: mct_tick_stop (cpu2)
+<6>[  808.750771]  [2:      swapper/2:    0] set_state_shutdown: mct_tick_stop (cpu2)
+<6>[  808.750803]  [2:      swapper/2:    0] CPU2: Booted secondary processor 0x0000000200 [0x410fd051]
+<6>[  808.751713]  [0:   binder:440_6: 2007] CPU2 is up
+<6>[  808.752192]  [3:      swapper/3:    0] Detected VIPT I-cache on CPU3
+<6>[  808.752256]  [3:      swapper/3:    0] set_state_shutdown: mct_tick_stop (cpu3)
+<6>[  808.752273]  [3:      swapper/3:    0] set_state_shutdown: mct_tick_stop (cpu3)
+<6>[  808.752306]  [3:      swapper/3:    0] CPU3: Booted secondary processor 0x0000000300 [0x410fd051]
+<6>[  808.753194]  [2:   binder:440_6: 2007] CPU3 is up
+<6>[  808.753844]  [4:      swapper/4:    0] Detected VIPT I-cache on CPU4
+<6>[  808.753949]  [4:      swapper/4:    0] set_state_shutdown: mct_tick_stop (cpu4)
+<6>[  808.753967]  [4:      swapper/4:    0] set_state_shutdown: mct_tick_stop (cpu4)
+<6>[  808.754014]  [4:      swapper/4:    0] CPU4: Booted secondary processor 0x0000010000 [0x410fd051]
+<6>[  808.754785]  [4:        cpuhp/4:   36] exynos_acme: CPUFREQ domain1 registered
+<6>[  808.755409]  [0:   binder:440_6: 2007] CPU4 is up
+<6>[  808.755828]  [5:      swapper/5:    0] Detected VIPT I-cache on CPU5
+<6>[  808.755884]  [5:      swapper/5:    0] set_state_shutdown: mct_tick_stop (cpu5)
+<6>[  808.755898]  [5:      swapper/5:    0] set_state_shutdown: mct_tick_stop (cpu5)
+<6>[  808.755931]  [5:      swapper/5:    0] CPU5: Booted secondary processor 0x0000010100 [0x410fd051]
+<6>[  808.756988]  [0:   binder:440_6: 2007] CPU5 is up
+<6>[  808.757392]  [6:      swapper/6:    0] Detected VIPT I-cache on CPU6
+<6>[  808.757450]  [6:      swapper/6:    0] set_state_shutdown: mct_tick_stop (cpu6)
+<6>[  808.757467]  [6:      swapper/6:    0] set_state_shutdown: mct_tick_stop (cpu6)
+<6>[  808.757502]  [6:      swapper/6:    0] CPU6: Booted secondary processor 0x0000010200 [0x410fd051]
+<6>[  808.757630]  [6:      swapper/6:    0] set_state_shutdown: mct_tick_stop (cpu6)
+<6>[  808.757676]  [6:      swapper/6:    0] set_state_shutdown: mct_tick_stop (cpu6)
+<6>[  808.758848]  [0:   binder:440_6: 2007] CPU6 is up
+<6>[  808.759228]  [7:      swapper/7:    0] Detected VIPT I-cache on CPU7
+<6>[  808.759295]  [7:      swapper/7:    0] set_state_shutdown: mct_tick_stop (cpu7)
+<6>[  808.759310]  [7:      swapper/7:    0] set_state_shutdown: mct_tick_stop (cpu7)
+<6>[  808.759345]  [7:      swapper/7:    0] CPU7: Booted secondary processor 0x0000010300 [0x410fd051]
+<6>[  808.760500]  [0:   binder:440_6: 2007] CPU7 is up
+<6>[  808.761816]  [0:   binder:440_6: 2007] usi_v2 11c22000.usi: usi_v2_resume_noirq mode:2
+<6>[  808.761935]  [0:   binder:440_6: 2007] exynos5-hsi2c 138a0000.hsi2c: exynos5_i2c_set_timing IPCLK = 199875000 OP_CLK = 400000 DIV = 33 Timing FS1 = 0x1F0FF00 TIMING FS2 = 0x30003E0 TIMING FS3 = 0x210000
+<6>[  808.761989]  [0:   binder:440_6: 2007] exynos5-hsi2c 138a0000.hsi2c: exynos5_i2c_set_timing IPCLK = 199875000 OP_CLK = 1000000 DIV = 13 Timing FS1(FS+) = 0x1F0FF00 TIMING FS2(FS+) = 0x30003F0 TIMING FS3(FS+) = 0xD0000
+<6>[  808.762062]  [0:   binder:440_6: 2007] exynos5-hsi2c 138b0000.hsi2c: exynos5_i2c_set_timing IPCLK = 199875000 OP_CLK = 400000 DIV = 33 Timing FS1 = 0x1F0FF00 TIMING FS2 = 0x30003E0 TIMING FS3 = 0x210000
+<6>[  808.762108]  [0:   binder:440_6: 2007] exynos5-hsi2c 138b0000.hsi2c: exynos5_i2c_set_timing IPCLK = 199875000 OP_CLK = 1000000 DIV = 13 Timing FS1(FS+) = 0x1F0FF00 TIMING FS2(FS+) = 0x30003F0 TIMING FS3(FS+) = 0xD0000
+<6>[  808.762174]  [0:   binder:440_6: 2007] exynos5-hsi2c 138c0000.hsi2c: exynos5_i2c_set_timing IPCLK = 199875000 OP_CLK = 400000 DIV = 33 Timing FS1 = 0x1F0FF00 TIMING FS2 = 0x30003E0 TIMING FS3 = 0x210000
+<6>[  808.762998]  [0:   binder:440_6: 2007] nanohub-ipc 11a00000.contexthub: nanohub log to kernel on
+<6>[  808.763011]  [0:   binder:440_6: 2007] contexthub_alive_noirq start
+<6>[  808.764026]  [0:   binder:440_6: 2007] contexthub_alive_noirq end
+<6>[  808.764144]  [0:   binder:440_6: 2007] mif: modem_ctrl_set_kerneltime: time = 3086.854097
+<3>[  808.764161]  [0:   binder:440_6: 2007] mif: resume_cp: s318ap: pda_active:1
+<3>[  808.764173]  [0:   binder:440_6: 2007] mif: modem_resume: s318ap
+<7>[  808.767210]  [0:   binder:440_6: 2007] PM: noirq resume of devices complete after 6.566 msecs
+<6>[  808.767429] I[3:  kworker/u16:8:  955] ieee80211 phy0: wlbt: I: hip4_wq_ctrl: WIFI wakeup by MLME frame 0x231d:
+<6>[  808.767446] I[3:  kworker/u16:8:  955] wlbt: SCSC_HEX->|1d 23 xx xx xx xx xx xx xx xx xx xx xx xx xx xx
+<6>[  808.767455] I[3:  kworker/u16:8:  955] wlbt: SCSC_HEX->|00 00 xx xx xx xx xx xx xx xx xx xx xx xx xx xx
+<6>[  808.767463] I[3:  kworker/u16:8:  955] wlbt: SCSC_HEX->|12 00
+<6>[  808.767571]  [2:  kworker/u16:2:  179] ieee80211 phy0: wlbt: I: slsi_send_rcl_channel_list_event: Event: SLSI_NL80211_VENDOR_RCL_CHANNEL_LIST_EVENT(30)
+<6>[  808.769990]  [0:   binder:440_6: 2007] exynos-devfreq 17000010.devfreq_mif: Resume frequency is 421000
+<6>[  808.770909]  [0:   binder:440_6: 2007] exynos-devfreq 17000020.devfreq_int: Resume frequency is 100000
+<6>[  808.771232]  [0:   binder:440_6: 2007] exynos-devfreq 17000030.devfreq_disp: Resume frequency is 134000
+<6>[  808.771268]  [0:   binder:440_6: 2007] exynos-devfreq 17000040.devfreq_cam: Resume frequency is 650000
+<6>[  808.771311]  [0:   binder:440_6: 2007] exynos-devfreq 17000050.devfreq_aud: Resume frequency is 259000
+<7>[  808.772911]  [0:   binder:440_6: 2007] PM: early resume of devices complete after 5.347 msecs
+<6>[  808.773651]  [0:   binder:440_6: 2007] wlbt: platform_mif_module_resume: 
+<6>[  808.773679]  [0:   binder:440_6: 2007] wlbt: platform_mif_resume: Clear WLBT_ACTIVE_CLR flag
+<6>[  808.773711]  [0:   binder:440_6: 2007] wlbt: mxman_resume: 
+<6>[  808.773727]  [0:   binder:440_6: 2007] wlbt: mxman_resume: MM_HOST_RESUME
+<6>[  808.773745]  [0:   binder:440_6: 2007] wlbt: __mxlogger_generate_sync_record: Get FW time
+<6>[  808.776899]  [0:   binder:440_6: 2007] wlbt: __mxlogger_generate_sync_record: Sample, 808775388997, 1691280886, 1798631486.866855
+<6>[  808.776917]  [0:   binder:440_6: 2007] wlbt: __mxlogger_generate_sync_record: Sync delta 3128730
+<6>[  808.776934]  [0:   binder:440_6: 2007] wlbt: srvman_resume_services: 
+<6>[  808.776951]  [0:   binder:440_6: 2007] ieee80211 phy.: wlbt: I: wlan_resume: Nofity registered functions
+<6>[  808.776962]  [0:   binder:440_6: 2007] ieee80211 phy.: wlbt: I: sap_mlme_notifier: Notifier event received: 3
+<6>[  809.887341] I[0:      swapper/0:    0] mif: LNK-RX(29): f8 ec 1d 00 19 00 58 00 07 06 03 61 63 63 0e 61 ...
+<6>[  813.727271] I[0:      swapper/0:    0] mif: LNK-RX(29): f8 ec 1d 00 19 00 59 00 07 06 03 5f 63 63 10 5f ...
+<6>[  831.647352] I[0:      swapper/0:    0] mif: LNK-RX(29): f8 ec 1d 00 19 00 5a 00 07 06 03 61 63 63 0e 61 ...
+NOTICE:  EPBL Self Decryption success
+NOTICE:  SecureBoot: [BL2] Check digital signature and RP count success
+NOTICE:  EPBL: v1.5(release):London-QP1A-1907R1-1-g38e5fec
+NOTICE:  EPBL: Built : 13:55:07, Sep 17 2021
+Enable APM
+
+init acpm_dvfs_ipc
+
+<DMCINIT>
+
+00001@init:00392
+
+00002@init:00397
+
+00003@init:00037
+
+00004@init:00043
+
+00005@init:00052
+
+00006@init:00061
+
+00007@init:00067
+
+00008@init:00406
+
+00009@init:00412
+
+<NET>000u:0.17:0000000030300132</NET>
+
+00010@init:00424
+
+00011@init:00307
+
+00012@init:00322
+
+00013@init:00336
+
+00014@init:00430
+
+00015@init:00442
+
+00016@init:00362
+
+00017@init:00448
+
+00018@training:01354
+
+00019@training:01362
+
+00020@training:00417
+
+00021@training:00430
+
+00022@training:00435
+
+00023@training:00430
+
+00024@training:00435
+
+00025@training:00440
+
+00026@training:00540
+
+00027@training:00558
+
+00028@training:00540
+
+00029@training:00558
+
+00030@training:00540
+
+00031@training:00558
+
+00032@training:00540
+
+00033@training:00558
+
+00034@training:00445
+
+00035@training:00449
+
+00036@training:00458
+
+00037@training:01370
+
+00038@dmc_soc:00775
+
+00039@dmc_soc:00790
+
+00040@init:00464
+
+00041@init:00469
+
+00042@init:00473
+
+</DMCINIT>
+
+cmu init
+
+NOTICE:  SecureBoot: [LK] Check digital signature and RP count success
+NOTICE:  SecureBoot: [EL3] Check digital signature and RP count success
+NOTICE:  EL3 Monitor Decryption success
+[0:    0.474967 ] 
+[0:    0.476581 ] Samsung LK Boot 1.0 for SM-A217F (May 14 2024 - 15:47:34 80526509)
+[0:    0.484052 ] EXYNOS3830 EVT 0.1 (Base on ARM CortexA55)
+[0:    0.489439 ] 3072MB / Rev 6 / A217FXXSCDXXX / (PKG_ID redacted) / LOT_ID redacted / SHIP /rst_stat:0x1000000 / CL0_WDTRESET
+[0:    0.500571 ] sbl_check_dump_gpr: LLC init state clear!! (0x00000000)
+[0:    0.507070 ] DFD: sjtag is enabled(1)
+[0:    0.510890 ] retboot reason: 0x0 - Power/Emergency Reset
+[0:    0.516360 ] Core stat at previous(IRAM)
+[0:    0.520443 ] Core0: Hotplug (0x4)
+[0:    0.523917 ] Core1: Hotplug (0x4)
+[0:    0.527391 ] Core2: Hotplug (0x4)
+[0:    0.530865 ] Core3: Hotplug (0x4)
+[0:    0.534340 ] Core4: Hotplug (0x4)
+[0:    0.537814 ] Core5: Hotplug (0x4)
+[0:    0.541288 ] Core6: Hotplug (0x4)
+[0:    0.544762 ] Core7: Hotplug (0x4)
+[0:    0.548236 ] Core stat at previous(KERNEL)
+[0:    0.552492 ] Core0: Power/Emergency Reset: 0x0
+[0:    0.557095 ] Core1: Power/Emergency Reset: 0x0
+[0:    0.561698 ] Core2: Power/Emergency Reset: 0x0
+[0:    0.566302 ] Core3: Power/Emergency Reset: 0x0
+[0:    0.570905 ] Core4: Power/Emergency Reset: 0x0
+[0:    0.575508 ] Core5: Power/Emergency Reset: 0x0
+[0:    0.580111 ] Core6: Power/Emergency Reset: 0x0
+[0:    0.584715 ] Core7: Power/Emergency Reset: 0x0
+[0:    0.589350 ] DUMP_EN disabled. Skip debug info.
+[0:    0.594008 ] ---------------------------------------------------------
+[0:    0.600696 ] dfd_soc_run_post_processing: clear DUMP EN for SW RESET
+[0:    0.607212 ] after_dfd_work: SW RESET (f00b167f)
+[0:    0.611990 ] set_minform_magic: before: 0 (type: 2, magic: 8)
+[0:    0.617895 ] set_minform_magic: after: 80
+NOTICE:  EPBL Self Decryption success
+NOTICE:  SecureBoot: [BL2] Check digital signature and RP count success
+NOTICE:  EPBL: v1.5(release):London-QP1A-1907R1-1-g38e5fec
+NOTICE:  EPBL: Built : 13:55:07, Sep 17 2021
+Enable APM
+
+init acpm_dvfs_ipc
+
+<DMCINIT>
+
+00001@init:00392
+
+00002@init:00397
+
+00003@init:00037
+
+00004@init:00043
+
+00005@init:00052
+
+00006@init:00061
+
+00007@init:00067
+
+00008@init:00406
+
+00009@init:00412
+
+<NET>000u:0.17:0000000030300132</NET>
+
+00010@init:00424
+
+00011@init:00307
+
+00012@init:00322
+
+00013@init:00336
+
+00014@init:00430
+
+00015@init:00442
+
+00016@init:00362
+
+00017@init:00448
+
+00018@training:01354
+
+00019@training:01362
+
+00020@training:00417
+
+00021@training:00430
+
+00022@training:00435
+
+00023@training:00430
+
+00024@training:00435
+
+00025@training:00440
+
+00026@training:00540
+
+00027@training:00558
+
+00028@training:00540
+
+00029@training:00558
+
+00030@training:00540
+
+00031@training:00558
+
+00032@training:00540
+
+00033@training:00558
+
+00034@training:00445
+
+00035@training:00449
+
+00036@training:00458
+
+00037@training:01370
+
+00038@dmc_soc:00775
+
+00039@dmc_soc:00790
+
+00040@init:00464
+
+00041@init:00469
+
+00042@init:00473
+
+</DMCINIT>
+
+cmu init
+
+NOTICE:  SecureBoot: [LK] Check digital signature and RP count success
+NOTICE:  SecureBoot: [EL3] Check digital signature and RP count success
+NOTICE:  EL3 Monitor Decryption success
+[0:    0.461685 ] 
+[0:    0.463302 ] Samsung LK Boot 1.0 for SM-A217F (May 14 2024 - 15:47:34 80526509)
+[0:    0.470773 ] EXYNOS3830 EVT 0.1 (Base on ARM CortexA55)
+[0:    0.476160 ] 3072MB / Rev 6 / A217FXXSCDXXX / (PKG_ID redacted) / LOT_ID redacted / SHIP /rst_stat:0x20000000
+[0:    0.486076 ] [RERE] check_watchdog_bit: check_watchdog_bit: this should be watchdog
+[0:    0.493877 ] sbl_check_dump_gpr: LLC init state clear!! (0x00000000)
+[0:    0.500393 ] DFD: sjtag is enabled(1)
+[0:    0.505266 ] call s2mu106 charger
+[0:    0.508586 ] call s2mu106 fuelgauge
+[0:    0.512253 ] usb_acm_func_probe
+[0:    0.515535 ] FLEXPMU-DBG: CLUSTER0_CPU0_STATES - 0x80
+[0:    0.520739 ] FLEXPMU-DBG: CLUSTER0_CPU1_STATES - 0x80
+[0:    0.525950 ] FLEXPMU-DBG: CLUSTER0_CPU2_STATES - 0x80
+[0:    0.531161 ] FLEXPMU-DBG: CLUSTER0_CPU3_STATES - 0x80
+[0:    0.536372 ] FLEXPMU-DBG: CLUSTER0_NONCPU_STATES - 0x10
+[0:    0.541757 ] FLEXPMU-DBG: CLUSTER1_CPU0_STATES - 0x80
+[0:    0.546968 ] FLEXPMU-DBG: CLUSTER1_CPU1_STATES - 0x80
+[0:    0.552180 ] FLEXPMU-DBG: CLUSTER1_CPU2_STATES - 0x80
+[0:    0.557391 ] FLEXPMU-DBG: CLUSTER1_CPU3_STATES - 0x80
+[0:    0.562602 ] FLEXPMU-DBG: CLUSTER1_NONCPU_STATES - 0x80
+[0:    0.567987 ] FLEXPMU-DBG: CP_STATES - 0x10
+[0:    0.572243 ] FLEXPMU-DBG: GNSS_STATES - 0x10
+[0:    0.576673 ] FLEXPMU-DBG: WLBT_STATES - 0x10
+[0:    0.581102 ] FLEXPMU-DBG: MIF_STATES - 0x0
+[0:    0.585358 ] FLEXPMU-DBG: TOP_STATES - 0x0
+[0:    0.589614 ]           pd-hsi - 0x10	          pd-g3d - 0x10	      pd-mfcmscl - 0x10	          pd-dpu - 0x10	          pd-aud - 0x10	           pd-is - 0x10	
+[0:    0.603855 ] 
+[0:    0.605597 ] FLEXPMU-DBG: [UP] RUNNING_SEQUENCER - DONE
+[0:    0.610983 ] FLEXPMU-DBG: [DOWN] RUNNING_SEQUENCER - DONE
+[0:    0.616541 ] FLEXPMU-DBG: APSOC_SEQ_TOTAL_COUNT - 1045
+[0:    0.621837 ] FLEXPMU-DBG: MIF_SEQ_TOTAL_COUNT - 21843
+[0:    0.627048 ] FLEXPMU-DBG: APSOC_SLEEP_SEQ_COUNT - 30
+[0:    0.632172 ] FLEXPMU-DBG: MIF_SLEEP_SEQ_COUNT - 21206
+[0:    0.637384 ] FLEXPMU-DBG: APSOC_SICD_SEQ_COUNT - 1015
+[0:    0.642595 ] FLEXPMU-DBG: MIF_SICD_SEQ_COUNT - 637
+[0:    0.647546 ] FLEXPMU-DBG:  NO POWER MODE
+[0:    0.651627 ] FLEXPMU-DBG: CPU_SEQ_STATUS - cpu0:off, cpu1:off, cpu2:off, cpu3:off, cpu4:off, cpu5:off, cpu6:off, cpu7:off
+[0:    0.663655 ] s2mpu12_set_wtsr: enable
+[0:    0.667389 ] s2mpu12_set_smpl: enable
+[0:    0.671212 ] PMIC_S2MPU12_ID	= 0x01
+[0:    0.674777 ] PMIC_INT1    	= 0x00
+[0:    0.678251 ] PMIC_INT2    	= 0x90 RTC1S WRSTB
+[0:    0.682768 ] PMIC_INT3    	= 0x00
+[0:    0.686242 ] PMIC_INT4    	= 0x00
+[0:    0.689716 ] PMIC_INT5    	= 0x00
+[0:    0.693190 ] PMIC_INT6    	= 0x00
+[0:    0.696664 ] PMIC_STATUS1 	= 0x12 JIGONB MR1B
+[0:    0.701181 ] PMIC_STATUS2 	= 0x00
+[0:    0.704655 ] PMIC_PWRONSRC	= 0x08 MRST
+[0:    0.708564 ] PMIC_OFFSRC  	= 0x00
+[0:    0.712038 ] PMIC_RTC_CTRL	= 0x02
+[0:    0.715512 ] PMIC_RTC_SMPL	= 0xc3
+[0:    0.719426 ] RTC TIME: 2026-12-30 11:52(0x08)AM
+[0:    0.724290 ] default_dp_pmic_init: Do nothing
+[0:    0.728725 ] pdic_s2mu106_pdic_init:
+[0:    0.732458 ] pdic_is_s2mu106:
+[0:    0.735910 ] pdic_is_s2mu106: reg:b2 - val:00 ret:00
+[0:    0.741189 ] pdic_s2mu106_pdic_init: 0x1 = 0x0
+[0:    0.745945 ] pdic_s2mu106_pdic_init: 0x2 = 0xfa
+[0:    0.750788 ] pdic_s2mu106_pdic_init: 0x3 = 0x88
+[0:    0.755630 ] pdic_s2mu106_pdic_init: 0x4 = 0x90
+[0:    0.760473 ] pdic_s2mu106_pdic_init: 0x5 = 0x88
+[0:    0.765315 ] pdic_s2mu106_pdic_init: 0x6 = 0x88
+[0:    0.770156 ] pdic_s2mu106_pdic_init: 0x7 = 0x46
+[0:    0.775000 ] pdic_s2mu106_pdic_init: 0x8 = 0xa
+[0:    0.779754 ] pdic_s2mu106_pdic_init: 0x9 = 0x0
+[0:    0.784510 ] pdic_s2mu106_pdic_init: 0xa = 0x8d
+[0:    0.789352 ] pdic_s2mu106_pdic_init: 0xb = 0x10
+[0:    0.794195 ] pdic_s2mu106_pdic_init: 0xc = 0x90
+[0:    0.799037 ] pdic_s2mu106_pdic_init: 0x18 = 0xd3
+[0:    0.803968 ] pdic_s2mu106_pdic_init: 0xb2 = 0x0
+[0:    0.810810 ] s2mu106_get_vbvolt: apple: 0x04, dev3: 0x00
+[0:    0.816113 ] s2mu106_get_vbvolt: vbvolt: 0x00
+[0:    0.821209 ] pdic_s2mu106_pdic_init:  BEFORE VBUS(0)
+[0:    0.829476 ] s2mu106_muic_get_adc_value: ADC:0x1f
+[0:    0.834496 ] s2mu106_init_microusb_ic: MUIC: Enable BC1.2
+[0:    0.840144 ] s2mu106_init_microusb_ic: MUIC: CONTROL writing success.
+[0:    0.847156 ] s2mu106_init_microusb_ic: MUIC: CONTROL:0x13
+[0:    0.853125 ] s2mu106_init_microusb_ic: MUIC: TIMING3: 0x04
+[0:    0.861951 ] s2mu106_muic_get_attached_device: INT[1:0x00, 2:0x00]
+[0:    0.868123 ] s2mu106_muic_get_attached_device: DEV[1:0x00, 2:0x00, 3:0x00]
+[0:    0.875800 ] s2mu106_get_vbvolt: apple: 0x04, dev3: 0x00
+[0:    0.881103 ] s2mu106_get_vbvolt: vbvolt: 0x00
+[0:    0.885621 ] check_pdic_info: [1] PDIC
+[0:    0.889530 ] ifconn_init: Active pdic device.
+[0:    0.895650 ] s2mu106_muic_get_attached_device: INT[1:0x00, 2:0x00]
+[0:    0.901822 ] s2mu106_muic_get_attached_device: DEV[1:0x00, 2:0x00, 3:0x00]
+[0:    0.909499 ] s2mu106_get_vbvolt: apple: 0x04, dev3: 0x00
+[0:    0.914802 ] s2mu106_get_vbvolt: vbvolt: 0x00
+[0:    0.919319 ] check_pdic_info: [1] PDIC
+[0:    0.923227 ] ifconn_init: PDIC Mode
+[0:    0.926877 ] pdic_s2mu106_read_adc:
+[0:    0.930844 ] pdic_s2mu106_read_adc: RID = 00(RID_0)
+[0:    0.935713 ] pdic_s2mu106_read_adc:
+[0:    0.939681 ] pdic_s2mu106_read_adc: RID = 00(RID_0)
+[0:    0.944552 ] ifconn_get_jig_status: PDIC Mode
+[0:    0.949068 ] pdic_s2mu106_read_adc:
+[0:    0.953035 ] pdic_s2mu106_read_adc: RID = 00(RID_0)
+[0:    0.957905 ] ifconn_is_pdic_jig_device: rid=00
+[0:    0.963795 ] s2mu106_init_charger: chgin(SC_CTRL1: 0x12), wcin(SC_CTRL2: 0x12
+[0:    0.963803 ] s2mu106_init_charger: fcc(SC_CTRL7: 0x01), en_chg(SC_CTRL0: 0x01)
+[0:    0.964391 ] s2mu106_keep_charger_status : 0x95 : 0xa7
+[0:    0.968521 ] s2mu106_init_charger: [before] chg_vl_val(0x77) , chg_vl_flag(0x88)
+[0:    0.969108 ] ifconn_get_jig_status_vb: PDIC Mode
+[0:    0.969115 ] pdic_s2mu106_read_adc:
+[0:    0.969439 ] pdic_s2mu106_read_adc: RID = 00(RID_0)
+[0:    0.970086 ] s2mu106_get_vbvolt: apple: 0x04, dev3: 0x00
+[0:    0.970092 ] s2mu106_get_vbvolt: vbvolt: 0x00
+[0:    0.970096 ] ifconn_is_pdic_jig_device_vb: rid=00 vbus=0
+[0:    0.974165 ] s2mu106_disable_lsi_factory_mode: DISABLE FACTORY MODE !!!!!
+[0:    0.974168 ] s2mu106_check_factory_mode: factory mode(0)!!
+[0:    0.974172 ] s2mu106_init_charger: factory mode(0)!!
+[0:    0.978240 ] s2mu106_disable_lsi_factory_mode: DISABLE FACTORY MODE !!!!!
+[0:    0.978826 ] s2mu106_disable_cool_chg: disable cool chg
+[0:    0.980425 ] s2mu106_set_float_voltage: SC_CTRL5: 0x5a
+[0:    0.981333 ] s2mu106_set_charger_state : S2MU106_CHG_CTRL0 : 0x3
+[0:    0.981340 ] s2mu106_set_watchdog_timer_time: 5
+[0:    0.982506 ] s2mu106_set_watchdog_timer: ENABLE
+[0:    0.983414 ] s2mu106_set_watchdog_timer: SC_CTRL12: 0x1a
+[0:    0.984320 ] s2mu106_set_watchdog_kick: CHG fault status : 0x00
+[0:    0.984673 ] s2mu106_set_watchdog_kick: CHG_CTRL0 : 0x03
+[0:    0.986158 ] s2mu106_chg_set_topoff: topoff CHG_CTRL10: 0xaa
+[0:    0.986809 ] ReadFGRegisterWord: REG(0x5) = 0x7a3d
+[0:    0.987457 ] ReadFGRegisterWord: REG(0x5) = 0x7a3d
+[0:    0.987463 ] s2mu106_fuel_gauge_read_vcell: vbat(3819)
+[0:    0.988110 ] s2mu106_get_vbvolt: apple: 0x04, dev3: 0x00
+[0:    0.988116 ] s2mu106_get_vbvolt: vbvolt: 0x00
+[0:    0.988441 ] s2mu106_muic_get_adc_value: ADC:0x1f
+[0:    0.988445 ] s2mu106_get_charger_status: INVALID CHARGER[No VBUS]
+[0:    0.990054 ] s2mu106_muic_get_attached_device: INT[1:0x00, 2:0x00]
+[0:    0.990060 ] s2mu106_muic_get_attached_device: DEV[1:0x00, 2:0x00, 3:0x00]
+[0:    0.990757 ] s2mu106_get_vbvolt: apple: 0x04, dev3: 0x00
+[0:    0.990762 ] s2mu106_get_vbvolt: vbvolt: 0x00
+[0:    0.992698 ] s2mu106_muic_get_attached_device: INT[1:0x00, 2:0x00]
+[0:    0.992704 ] s2mu106_muic_get_attached_device: DEV[1:0x00, 2:0x00, 3:0x00]
+[0:    0.993352 ] s2mu106_get_vbvolt: apple: 0x04, dev3: 0x00
+[0:    0.993357 ] s2mu106_get_vbvolt: vbvolt: 0x00
+[0:    0.993361 ] s2mu106_set_auto_current: chg_state:0x0, ta:0, usb:0
+[0:    0.993366 ] s2mu106_set_auto_current: set charge current(in:500, out:450), vcell:3819mv
+[0:    0.994275 ] s2mu106_set_chgin_input_current : S2MU106_CHG_CTRL1: 0x12
+[0:    0.995251 ] s2mu106_set_charging_current : S2MU106_CHG_CTRL7: 0x08
+[0:    0.995577 ] s2mu106_muic_get_adc_value: ADC:0x1f
+[0:    0.996485 ] s2mu106_fuel_gauge_set_sys_voltage: S2MU106_REG_CTRL0(0x50)
+[0:    0.997455 ] s2mu106_jig_switch_control: POR state = 0x00, 0x1E = 0x 3, data_ver = 0x6(0x6), is_factory_mode(0), jig_status(0)
+[0:    0.998107 ] ReadFGRegisterWord: REG(0x5) = 0x7a3d
+[0:    0.998757 ] ReadFGRegisterWord: REG(0x5) = 0x7a3d
+[0:    0.998762 ] s2mu106_fuel_gauge_read_vcell: vbat(3819)
+[0:    0.998766 ] s2mu106_jig_switch_control: Fuelgauge is Already initialized
+[0:    0.999672 ] s2mu106_set_charger_state : S2MU106_CHG_CTRL0 : 0x3
+[0:    1.000191 ] s2mu106_adc_read_temp: ch = 1, temp = 26, temp_adc = 1983
+[0:    1.001101 ] ReadFGRegisterWord: REG(0x9) = 0x1e2f
+[0:    1.001749 ] ReadFGRegisterWord: REG(0x9) = 0x1e2f
+[0:    1.001756 ] s2mu106_fuel_gauge_read_soc_four_digits: raw capacity (0x1e2f:4716)
+[0:    1.002404 ] ReadFGRegisterWord: REG(0x5) = 0x7a3d
+[0:    1.003100 ] ReadFGRegisterWord: REG(0x5) = 0x7a3d
+[0:    1.003106 ] s2mu106_fuel_gauge_read_vcell: vbat(3819)
+[0:    1.003109 ] s2mu106_init_fuelgauge: SOC(4716), VCELL(3819)
+[0:    1.004016 ] s2mu106_set_charger_state : S2MU106_CHG_CTRL0 : 0x3
+[0:    1.004038 ] register_panel: panel nt36575_default registered!
+[0:    1.004042 ] register_panel: panel td4150_a21s_dv registered!
+[0:    1.004048 ] register_panel: panel td4150_a21s registered!
+[0:    1.004053 ] register_panel: panel hx83104_default registered!
+[0:    1.004058 ] register_panel: panel td4150_default registered!
+[0:    1.004063 ] MMC init
+[0:    1.008768 ] dwmci : Response Timed Out RINTSTS: 0x00000104
+[0:    1.008774 ] MMC0 send command 8 failed
+[0:    1.010783 ] dwmci : Response Timed Out RINTSTS: 0x00000104
+[0:    1.010788 ] MMC0 send command 8 failed
+[0:    1.012797 ] dwmci : Response Timed Out RINTSTS: 0x00000104
+[0:    1.012802 ] MMC0 send command 8 failed
+[0:    1.106288 ] MMC0 50Mhz 8bit DDR mode
+[0:    1.108301 ] MMC0 PON set in mmc_power_on_notification
+[0:    1.108311 ] MMC channel 0 initialize success
+[0:    1.108315 ] MMC0 vendor: 0x15
+[0:    1.108318 ] MMC0 PNM: 0x445836384d42
+[0:    1.108324 ] MMC0 MD: 2020 12
+[0:    1.108328 ] MMC0 FW: 0x03
+[0:    1.116586 ] MMC0 LC : 0
+[0:    1.128851 ] GetSignerVer : SignerVer03
+[0:    1.128856 ] Verify_Signature_Ecdsa 0xf940c3c8 6356, 0xf940da8c 512
+[0:    1.141170 ] check_signature (PIT) valid.
+[0:    1.164472 ] PARAM ENV VERSION: v1.0..
+[0:    1.164480 ] 
+[0:    1.164481 ] Skip DRAM training data
+[0:    1.164485 ] set_mrstb: set_as LOW (C7)
+[0:    1.164659 ] Secure boot is enabled (secure chip)
+[0:    1.186887 ] keystorage: read whole partition from the storage
+[0:    1.199681 ] keystorage: It is successfully loaded.
+[0:    1.199684 ] keystorage: init done successfully.
+[0:    1.199691 ] ssp: there is no ldfw partition
+[0:    1.199695 ] ssp: can not read ssp from the storage
+[0:    1.199698 ] ssp: init failed.
+[0:    1.199702 ] ldfw: booting device is eMMC.
+[0:    1.323529 ] ldfw: read whole partition from the storage
+[0:    1.323536 ] ldfw: 0th ldfw's version 0x50210714 name : CryptoManagerV50
+[0:    1.323545 ] ldfw: 1th ldfw's version 0x20190810 name : fmp_fw_V20
+[0:    1.323553 ] ldfw: 2th ldfw's version 0x20200408 name : drm_fw
+[0:    1.323560 ] ldfw: 3th ldfw's version 0x24211108 name : srpmb_fw
+[0:    1.323565 ] ldfw: 4th ldfw's version 0x20190814 name : hdcp_fw
+[0:    1.323571 ] ldfw: 5th ldfw's version 0x20150828 name : tail_fw
+[0:    1.323580 ] GetSignerVer : SignerVer03
+[0:    1.323587 ] ldfw: A217FXXSCDXXX
+[0:    1.323593 ] ldfw: init ldfw(s). whole ldfws size 0x3ec310
+[0:    1.401483 ] ldfw: try to init 5 ldfw(s). except 0 ldfw 5 ldfw(s) have been inited done.
+[0:    1.401496 ] ldfw: init done successfully.
+[0:    1.401500 ] [CM] get random number: start
+[0:    1.401546 ] [CM] get random number: success
+[0:    1.415981 ] RPMB: key already programmed
+[0:    1.416001 ] [CM] get random number: start
+[0:    1.416038 ] [CM] get random number: success
+[0:    1.452937 ] [CM] get random number: start
+[0:    1.452972 ] [CM] get random number: success
+[0:    1.467328 ] RPMB: Magic Block read: success
+[0:    1.467331 ] [CM] get random number: start
+[0:    1.467367 ] [CM] get random number: success
+[0:    1.481719 ] [CM] get random number: start
+[0:    1.481754 ] [CM] get random number: success
+[0:    1.496103 ] [CM] get random number: start
+[0:    1.496137 ] [CM] get random number: success
+[0:    1.510488 ] [CM] get random number: start
+[0:    1.510523 ] [CM] get random number: success
+[0:    1.524871 ] [CM] get random number: start
+[0:    1.524905 ] [CM] get random number: success
+[0:    1.539255 ] RPMB: rpmb_load_boot_table success
+[0:    1.539260 ] [KG] get_KG_flag init
+[0:    1.539263 ] [CM] get random number: start
+[0:    1.539297 ] [CM] get random number: success
+[0:    1.553692 ] [KG] 'Checking' state.
+[0:    1.579080 ] tzsw: read whole partition from the storage
+[0:    1.579090 ] GetSignerVer : SignerVer03
+[0:    1.579097 ] spayload: A217FXXSCDXXX
+[0:    1.639976 ] spayload: It is successfully loaded.
+[0:    1.639985 ] spayload: start sp
+[0:    1.763588 ] tzar: read whole partition from the storage
+[0:    1.779039 ] secure_payload: init done successfully.
+[0:    1.780301 ] 
+[0:    1.780303 ] EL3 Monitor information:
+[0:    1.780305 ] London-QP1A-1907R1-1-g38e 38e5fec 26a9673 8492339 9683c56 e162eaa swp real-aarch64-linux-android-gcc (GCC) 4.9.x 20150123 (prerelease)
+
+[0:    1.780309 ] 
+[0:    1.780312 ] ACPM: Framework's  version is �� um
+[0:    1.780317 ] ACPM: Plugin(id:1) version is f15d653 dave018 01:03:40 Sep 24 2020
+[0:    1.780332 ] ACPM: Plugin(id:2) version is  
+[0:    1.780337 ] ACPM: Plugin(id:3) version is e8398e5 jaeheon.kim 15:59:02 Sep 29 2020
+[0:    1.780355 ] ACPM: Plugin(id:4) version is a7160b6 dave018 00:51:45 Sep 24 2020
+[0:    1.780372 ] ACPM: Plugin(id:5) version is 6c09364 hsgil 12:47:58 Jul 22 2019
+[0:    1.780388 ] ACPM: Plugin(id:6) version is 8f2ee75 dave018 11:42:04 Mar 23 2020
+[0:    1.803699 ] initialize_ddi_data: usable! (1:0x22e), warranty reason : (0x030c)
+[0:    1.803706 ] DDI debug logs : (486/2048)bytes
+[0:    1.803710 ] [EFUSE] Update RP 0x3->0x5(0x0,0x0,0x0,0x1f)
+[EFUSE] Update done 0x5
+[EFUSE] Update RP 0x5->0x6(0x0,0x0,0x0,0x3f)
+[EFUSE] Update done 0x6
+[EFUSE] Update RP 0x6->0x7(0x0,0x0,0x0,0x7f)
+[EFUSE] Update done 0x7
+[EFUSE] Update RP 0x7->0x8(0x0,0x0,0x0,0xff)
+[EFUSE] Update done 0x8
+[EFUSE] Update RP 0x8->0xa(0x0,0x0,0x0,0x3ff)
+[EFUSE] Update done 0xa
+[EFUSE] Update RP 0xa->0xb(0x0,0x0,0x0,0x7ff)
+[EFUSE] Update done 0xb
+[EFUSE] Update RP 0xb->0xc(0x0,0x0,0x0,0xfff)
+[EFUSE] Update done 0xc
+
+[0:    1.812464 ] [TEEGRIS] register handler1, ret = 0x0
+[0:    1.820520 ] [TEEGRIS] register handler2, ret = 0x0
+[0:    1.820529 ] [TEEGRIS] disable handler registeration, ret = 0x0
+[0:    1.820534 ] [OTP] MODEL_ID read start
+[0:    1.820684 ] [OTP] MODEL_ID read value: 0x149
+[0:    1.820689 ] [OTP] USE_ROM_SEC_BOOT_KEY read: start
+[0:    1.820830 ] [OTP] USE_ROM_SEC_BOOT_KEY read value: 0x1
+[0:    1.820833 ] [OTP] ENABLE_AES read start
+[0:    1.820973 ] [OTP] ENABLE_AES read value: 0x0
+[0:    1.820976 ] [OTP] ANTIRBK_NS_AP0 read start
+[0:    1.821507 ] [OTP] ANTIRBK_NS_AP0 read value: 0xc
+[0:    1.821510 ] [OTP] ANTIRBK_SEC_CP read start
+[0:    1.821649 ] [OTP] ANTIRBK_SEC_CP read value: 0xc
+[0:    1.821652 ] [OTP] COMMERCIAL read start
+[0:    1.821792 ] [OTP] COMMERCIAL read value: 0x1
+[0:    1.821797 ] [OTP] TEST read start
+[0:    1.821938 ] [OTP] TEST read value: 0x0
+[0:    1.821944 ] [OTP] WARRANTY read start
+[0:    1.822082 ] [OTP] WARRANTY read value: 0x1
+[0:    1.822085 ] [OTP] JTAG_SW_LOCK read start
+[0:    1.822225 ] [OTP] JTAG_SW_LOCK read value: 0x1
+[0:    1.822228 ] [OTP] ENABLE_MODEL_ID read start
+[0:    1.822366 ] [OTP] ENABLE_MODEL_ID read value: 0x1
+[0:    1.822369 ] [OTP] ENABLE_ANTIRBK read start
+[0:    1.822507 ] [OTP] ENABLE_ANTIRBK read value: 0x1
+[0:    1.822511 ] [OTP] CUSTOM_FLAG read start
+[0:    1.822651 ] [OTP] CUSTOM_FLAG read value: 0x1
+[0:    1.822655 ] [OTP] CUSTOM_FLAG read start
+[0:    1.822794 ] [OTP] CUSTOM_FLAG read value: 0x1
+[0:    1.822797 ] [OTP] CUSTOM_FLAG read start
+[0:    1.822935 ] [OTP] CUSTOM_FLAG read value: 0x1
+[0:    1.822938 ] [OTP] CUSTOM_FLAG read start
+[0:    1.823075 ] [OTP] CUSTOM_FLAG read value: 0x0
+[0:    1.823078 ] [EFUSE] SMC Read the 0x0 ...
+[0:    1.823091 ] [EFUSE] SMC Read Count value: 12
+[0:    1.823093 ] [EFUSE] SMC Read the 0x1 ...
+[0:    1.823102 ] [EFUSE] SMC Read Count value: 1
+[0:    1.823105 ] [EFUSE] SMC Read the 0x2 ...
+[0:    1.823113 ] [EFUSE] SMC Read Count value: 0
+[0:    1.823117 ] [EFUSE] SMC Read the 0x3 ...
+[0:    1.823124 ] [EFUSE] SMC Read Count value: 1
+[0:    1.830270 ] [OTP] JTAG_KEY check start
+[0:    1.830301 ] [OTP] JTAG_KEY check: valid key
+[0:    1.830304 ] [OTP] ROM_SECURE_BOOT_KEY check start
+[0:    1.830322 ] [OTP] ROM_SECURE_BOOT_KEY check: valid key
+[0:    1.830326 ] fuse history 0x2
+[0:    1.832454 ] check_secure_ch_key_prov_flag : Flag is detected
+[0:    1.832461 ] check_secure_ch_key_prov_flag : cp_otp
+[0:    1.844599 ] [EFUSE] This is commercial device.
+[0:    1.844604 ] [CM] START: unwrap data with HWKEK
+[0:    1.844609 ] [CM] wrap/unwrap key: start
+[0:    1.844679 ] [CM] wrap/unwrap key: success
+[0:    1.844683 ] [CM] PASS: unwrap data with HWKEK
+[0:    1.844686 ] bl_read_esi
+[0:    1.864875 ] bl_init: rpmb is provisioned
+[0:    1.864922 ] em_create_cmd_req : num_of_items 4
+[0:    1.864934 ] em_cmd_print_command : [CMD] : [EM_CMD_INIT]
+[0:    1.864977 ] bootloader_key_first_do_step : init state is [COMPLETED], pass
+[0:    1.864987 ] bl_init: no need to write Core data(0x0)
+[0:    1.864991 ] bl_init: no need to write ESI data(0x0)
+[0:    1.864995 ] bl_init: ret = 0x00000000
+[0:    1.865002 ] bl_read_token
+[0:    1.878367 ] em_token_get_issuer_info : token is all zero
+[0:    1.878419 ] sbl_check_keypad: 0x0
+[0:    1.878424 ] sbl_check_reboot_mode: PINFORM = 0 ... sbl_check_reboot_mode: skip
+[0:    1.878434 ] EVT 0.1
+[0:    1.878439 ] DRAM Manufacturer = Samsung
+[0:    1.878442 ] DRAM Process ver = D1Y
+[0:    1.878446 ] DRAM Size = 3.000000GB
+[0:    1.888466 ] [TMU]: 28
+[0:    1.888471 ] ========================================
+[0:    1.888475 ] 
+[0:    1.888477 ] ### display_last_freq_volt:
+[0:    1.888480 ] Request_master: [AP] Target_domain: [BIG] freq: 1053000 [Mhz], volt: 756250 [uV]
+[0:    1.888486 ] Request_master: [AP] Target_domain: [LIT] freq: 1053000 [Mhz], volt: 756250 [uV]
+[0:    1.888491 ] Request_master: [AP] Target_domain: [MIF] freq: 845000 [Mhz], volt: 656250 [uV]
+[0:    1.888497 ] Request_master: [AP] Target_domain: [INT] freq: 334000 [Mhz], volt: 656250 [uV]
+[0:    1.888502 ] Request_master: [AP] Target_domain: [G3D] freq: 377000 [Mhz], volt: 656250 [uV]
+[0:    1.888507 ] Request_master: [AP] Target_domain: [AUD] freq: 259000 [Mhz], volt: 656250 [uV]
+[0:    1.888513 ] Request_master: [AP] Target_domain: [DISP] freq: 134000 [Mhz], volt: 656250 [uV]
+[0:    1.888518 ] 
+[0:    1.888520 ] ========================================
+[0:    1.888523 ] ECT Version: PARA000u
+[0:    1.903789 ] [DPRM] init_debug_param_element: DEBUG PARAM ELEM VERSION: 20110610
+[0:    1.903794 ] [DSOC] show_saved_ifpmic_state: not implemented
+[0:    1.903817 ] [CM] get random number: start
+[0:    1.903865 ] [CM] get random number: success
+[0:    1.918269 ] [SECD] set_sec_debug_stage: set as 0
+[0:    1.918274 ] [SECD] sdn_init: ver: 1
+[0:    1.918278 ] [SECD] sdn_init: Ver: 1 B: 30002 K: 10002
+[0:    1.918283 ] [SECD] sec_debug_init_buffer: 91200000 ~ 9120a9d0
+[0:    1.918289 ] [SECD] sec_debug_clear_logbuf_index: 80
+[0:    1.918296 ] [SECD] sec_debug_init_buffer_each:     auto_comment: 0x9120ab00 ~ 0x9120ba3c (clear)
+[0:    1.918305 ] [SECD] sec_debug_init_buffer_each:       extra_info: 0x9120bc00 ~ 0x9121bc00
+[0:    1.918313 ] [3830] handle_acpm_dump: acpm_dump: base: 9000c800 size: 28000
+[0:    1.918317 ] [3830] handle_info_summary: not implemented
+[0:    1.918320 ] [SECD] sec_debug_init_buffer: End of SDN dump: 9121bc00 (91400000)
+[0:    1.918385 ] [MTAB] dump_invalid_mtab_members: FAILED: rw_semaphore_count,rt_mutex_owner,printk_safe_seq_buf_buffer,task_struct_se__ftt_mark,task_struct_cpus_ptr,module_list,module_name,module_core_layout__base,module_core_layout__size,module_init_layout__base,module_init_layout__size,module_kallsyms,mod_kallsyms_symtab,mod_kallsyms_num_symtab,mod_kallsyms_strtab,mod_kallsyms_typetab,elf64_sym_st_name,elf64_sym_st_info,elf64_sym_st_value,elf64_sym_st_size,workqueue_struct_name,workqueue_struct_nr_pwqs_to_flush,workqueue_struct_flush_color,workqueue_struct_pwqs,pool_workqueue_pwqs_node,pool_workqueue_flush_color,pool_workqueue_nr_in_flight,pool_workqueue_pool,worker_pool_busy_hash,worker_hentry,worker_current_pwq,worker_task,raw_spinlock_owner_cpu,raw_spinlock_owner,rq_curr,task_struct_thread__keys_kernel,
+[0:    1.918394 ] [KSYM] sec_debug_next_ksyms_init: ksyms init successfully 82c1b000
+[0:    1.918398 ] [SECD] sec_debug_handle_partition: target_dprm_mask: 0
+[0:    1.918402 ] [SECD] sec_debug_verify_dprm_mask: dprm mask is init or corrupt (dprm mask: 0)
+[0:    1.920528 ] [BRST] init_debug_bootloader_reset_logs: magic = b0071257 / version = 20211216 / total sz = 64200 / MAX = 800
+[0:    1.926897 ] [BRST] init_debug_bootloader_reset_logs: bore_cnt = 374
+[0:    1.926903 ] [SECD] sec_debug_work:  --- let's burn ! --- 
+[0:    1.926908 ] [RERE] show_reset_reason_rawdata: rst_stat: 0x20000000, inform2: 0x80, inform3: 0x0
+[0:    1.926919 ] [RERE] set_reset_reason: set_reset_reason: set RR_THIS as DP(3)
+[0:    1.926925 ] RESET CAUSE - WATCHDOG RESET
+[0:    1.926930 ] [SECD] set_sec_debug_stage: set as 2
+[0:    1.926933 ] [SECD] check_debug_flag: 1: DEBUG FLAG is NOTYET
+[0:    1.934301 ] [SECD] is_sec_debug_work_case: work only STAGE B (0)
+[0:    1.936430 ] [DHIS] init_debug_param_hist: magic 1f5f3e9f / version 20211216
+[0:    1.936436 ] [DHIS] init_debug_param_hist: index: 23
+[0:    1.936441 ] [DHIS] init_debug_param_hist: available (30/10/f3c00/400--f4000)
+[0:    1.939015 ] [DHIS] make_this_reset: D2612301152
+[0:    1.939019 ] [DHIS] update_total_rr: prev: K000D023S000P000
+[0:    1.939028 ] [DHIS] update_total_rr: K000D024S000P000
+[0:    1.994181 ] [DHIS] load_reset_counter: 64: p[0] is NULL, 
+[0:    1.994187 ] [DHIS] load_reset_counter: TOTAL RSTCNT [24/index:23]: D261230101,D261227135,D261225192,D261225085,D261225071,D261225010,D261224144,D261224114,D261224082,D261223185,D261222220,D261222173,D261222064,D261221225,D261221184,D261221162,D261221113,D261221090,D261221022,D261220164,D261220124,D261219084,D261219022,D2612301152,
+[0:    1.999930 ] [HDSS] init_snapshot_kevent: empty [8]: break
+[0:    1.999951 ] [HDSS] debug_info_ss_item: freq: nr: 200 / size: 30 / total: 6000
+[0:    1.999958 ] [HDSS] debug_info_ss_item:       base: 0xf1041000 / end: 0xf1047000 / last: 0xf1044db0
+[0:    2.000059 ] [EXIN] sec_debug_set_extra_info_reset_status: 0x1000000/0x80/0x0
+[0:    2.007446 ] [EXIN] sec_debug_set_extra_info_rstcnt: RSTCNT: 24
+[0:    2.007472 ] [EXIN] sec_debug_print_bat: BAT 047/3808/0269/-00155
+[0:    2.007483 ] [DCOM] sec_debug_rooting_info: ddi set and warranty unset
+[0:    2.209887 ] [EXIN] sec_debug_set_extra_info_lastklog: klg: <6>[  831.647352] I[0:      swapper/0:    0] mif: LNK-RX(29): f8 ec 1d 00 19 00 5a 00 07 06 03 61 63 63 0e 61 ...
+
+[0:    2.209927 ] [DCOM] print_pclr: CPU0 PC is ZERO
+[0:    2.209932 ] [DCOM] print_pclr: CPU0 LR is ZERO
+[0:    2.209951 ] [DCOM] print_pclr: CPU1 PC is ZERO
+[0:    2.209957 ] [DCOM] print_pclr: CPU1 LR is ZERO
+[0:    2.209973 ] [DCOM] print_pclr: CPU2 PC is ZERO
+[0:    2.209979 ] [DCOM] print_pclr: CPU2 LR is ZERO
+[0:    2.209995 ] [DCOM] print_pclr: CPU3 PC is ZERO
+[0:    2.209999 ] [DCOM] print_pclr: CPU3 LR is ZERO
+[0:    2.210016 ] [DCOM] print_pclr: CPU4 PC is ZERO
+[0:    2.210021 ] [DCOM] print_pclr: CPU4 LR is ZERO
+[0:    2.210038 ] [DCOM] print_pclr: CPU5 PC is ZERO
+[0:    2.210043 ] [DCOM] print_pclr: CPU5 LR is ZERO
+[0:    2.210061 ] [DCOM] print_pclr: CPU6 PC is ZERO
+[0:    2.210067 ] [DCOM] print_pclr: CPU6 LR is ZERO
+[0:    2.210086 ] [DCOM] print_pclr: CPU7 PC is ZERO
+[0:    2.210090 ] [DCOM] print_pclr: CPU7 LR is ZERO
+[0:    2.210130 ] [ANLS] check_run_condition: skip, upload is disabled
+[0:    2.210134 ] [USTR] init_upload_cause_buf: 0xf9307528++200
+[0:    2.217538 ] [COMM] sec_debug_auto_comment: base: 0x9120ab00 RR: 3
+[0:    2.217545 ] [COMM] sec_debug_auto_comment: magic: head: 0xcafecafe (0x91200818) / tail: 0xc0ffee (0x9120a8fc)
+[0:    2.217601 ] [KSYM] vm_to_phys: ffffff800ac1e000 -> 0 wrong paddr
+[0:    2.217606 ] [KSYM] get_kernel_end: kernel end addr is invalid
+[0:    2.217611 ] [COMM] print_aa_hashtags: base: 0x9120ac24 (from 0x0xf93032b0 / 0)
+[0:    2.217640 ] [DCOM] print_pclr: CPU0 PC is ZERO
+[0:    2.217644 ] [DCOM] print_pclr: CPU0 LR is ZERO
+[0:    2.217651 ] [DCOM] print_pclr: CPU1 PC is ZERO
+[0:    2.217656 ] [DCOM] print_pclr: CPU1 LR is ZERO
+[0:    2.217663 ] [DCOM] print_pclr: CPU2 PC is ZERO
+[0:    2.217668 ] [DCOM] print_pclr: CPU2 LR is ZERO
+[0:    2.217673 ] [DCOM] print_pclr: CPU3 PC is ZERO
+[0:    2.217679 ] [DCOM] print_pclr: CPU3 LR is ZERO
+[0:    2.217684 ] [DCOM] print_pclr: CPU4 PC is ZERO
+[0:    2.217690 ] [DCOM] print_pclr: CPU4 LR is ZERO
+[0:    2.217695 ] [DCOM] print_pclr: CPU5 PC is ZERO
+[0:    2.217700 ] [DCOM] print_pclr: CPU5 LR is ZERO
+[0:    2.217706 ] [DCOM] print_pclr: CPU6 PC is ZERO
+[0:    2.217712 ] [DCOM] print_pclr: CPU6 LR is ZERO
+[0:    2.217718 ] [DCOM] print_pclr: CPU7 PC is ZERO
+[0:    2.217724 ] [DCOM] print_pclr: CPU7 LR is ZERO
+[0:    2.234903 ] [KSYM] ksyms_lookup_name: symbol matching failed: last_jiffies_update
+[0:    2.252085 ] [KSYM] ksyms_lookup_name: symbol matching failed: tick_do_timer_cpu
+[0:    2.252107 ] [DSOC] print_watchdog_caller: fail to get emerg_addr
+[0:    2.252568 ] [COMM] is_valid_ocp_str: all ocp pointers are NULL
+[0:    2.252575 ] [COMM] store_pr_auto: last_prio_level: -1, quit
+[0:    2.252581 ] [COMM] print_lastkmsg: base: 0x9120af1f remain_size: 0xa59
+[0:    2.455688 ] [SDWB] initialize_storage_write_buf: 7: (0++100000) 0xf940c3f8
+[0:    2.455921 ] [COMM] retouch_auto_comment: START @f9306570
+[0:    2.455968 ] [COMM] retouch_auto_comment: END
+[0:    2.456672 ] [SUMM] write_tank_comment_in_general_section: tank comment will be overflow,
+[0:    2.456758 ] [SUMM] sec_debug_summary_html_print_kernel: start to make ap info
+[0:    2.473952 ] [KSYM] ksyms_lookup_name: symbol matching failed: dump_stack_arch_desc_str
+[0:    2.491138 ] [KSYM] ksyms_lookup_name: symbol matching failed: linux_banner
+[0:    2.543372 ] [SUMM] sec_debug_summary_html_print_kernel: before KERNEL LOG: b402
+[0:    2.543379 ] [SUMM] print_kernel_logs: size for last kmsg : b3d1
+[0:    2.759059 ] [SUMM] sec_debug_summary_html_print_kernel: after  KERNEL LOG: 29
+[0:    2.762225 ] [SUMM] __print_tasklist: start to loop
+[0:    2.774222 ] [SUMM] __print_tasklist: Not enough space left
+[0:    2.774229 ] [SUMM] __print_tasklist: tasklist: END (345 tasks, 7 KB)
+[0:    2.774237 ] [SUMM] sec_debug_dump_summary: COMPLETE (e0cb)
+[0:    2.781622 ] [SDWB] flush_write_buf: LV2: 7: 5d600 ++ cb
+[0:    2.781628 ] [SDWB] close_storage_write_buf: outbuf is closed
+[0:    2.781632 ] [DPRM] dprm_add_rdx_dump: load storage dump entry from storage
+[0:    2.785878 ] [DPRM] dprm_add_rdx_dump: summary.html: d00700000000++100000
+[0:    2.785884 ] [DPRM] dprm_add_rdx_dump: found previous rdx entry: summary.html, 2, update it
+[0:    2.792253 ] [DHIS] update_debug_hist: index: 23, offset: 56800
+[0:    2.799632 ] [DHIS] fill_auto_comment: write at 0x56a00 (0xf940c3f8)
+[0:    2.799641 ] [COMM] retouch_auto_comment: START @f940c3f8
+[0:    2.799687 ] [COMM] retouch_auto_comment: END
+[0:    2.807057 ] [DHIS] fill_extra_info: write at 0x57a00 (0xf940c3f8)
+[0:    2.818711 ] [DSOC] fill_third_section_info: not support third section
+[0:    2.818716 ] [SECD] sec_debug_work: backup sec debug result to DPRM
+[0:    2.826085 ] [SECD] sec_debug_save_all: store all debug data to DPRM
+[0:    2.826089 ] [SECD] store_reset_reason_to_param: set param reset_reason as (3, D)
+[0:    2.840823 ] [COMM] sec_debug_store_auto_comment_to_param: store auto comment
+[0:    2.843950 ] [SECD] update_cmdline: add cmdline as 3
+[0:    2.843976 ] [IDEC] destroy_tree: free root
+[0:    2.843982 ] [DHIS] write_debug_history_dump: write readable dumpfile
+[0:    2.846107 ] [DPRM] erase_debug_param: TYPE: 1 / BLKLEN: 800
+[0:    2.846112 ] [DPRM] dprm_erase: base: 1e800 len: 800
+[0:    2.852147 ] [SDWB] initialize_storage_write_buf: 1: (0++100000) 0xf940c3c8
+[0:    2.852154 ] [DHIS] write_debug_history_dump: start index: 23
+[0:    2.862291 ] [DHIS] write_debug_history_dump: idx: 23 offset: 56800
+[0:    2.883500 ] [DHIS] write_debug_history_dump: idx: 22 offset: 52c00
+[0:    2.897702 ] [DHIS] write_debug_history_dump: idx: 21 offset: 4f000
+[0:    2.903895 ] [DHIS] write_debug_history_dump: idx: 20 offset: 4b400
+[0:    2.926102 ] [DHIS] write_debug_history_dump: idx: 19 offset: 47800
+[0:    2.940305 ] [DHIS] write_debug_history_dump: idx: 18 offset: 43c00
+[0:    2.956508 ] [DHIS] write_debug_history_dump: idx: 17 offset: 40000
+[0:    2.970711 ] [DHIS] write_debug_history_dump: idx: 16 offset: 3c400
+[0:    2.999928 ] [DHIS] write_debug_history_dump: idx: 15 offset: 38800
+[0:    3.010127 ] [DHIS] write_debug_history_dump: idx: 14 offset: 34c00
+[0:    3.023328 ] [DHIS] write_debug_history_dump: idx: 13 offset: 31000
+[0:    3.055547 ] [DHIS] write_debug_history_dump: idx: 12 offset: 2d400
+[0:    3.069748 ] [DHIS] write_debug_history_dump: idx: 11 offset: 29800
+[0:    3.080946 ] [DHIS] write_debug_history_dump: idx: 10 offset: 25c00
+[0:    3.096297 ] [DHIS] write_debug_history_dump: idx: 9 offset: 22000
+[0:    3.111500 ] [DHIS] write_debug_history_dump: idx: 8 offset: 1e400
+[0:    3.137715 ] [DHIS] write_debug_history_dump: idx: 7 offset: 1a800
+[0:    3.144909 ] [DHIS] write_debug_history_dump: idx: 6 offset: 16c00
+[0:    3.152102 ] [DHIS] write_debug_history_dump: idx: 5 offset: 13000
+[0:    3.176313 ] [DHIS] write_debug_history_dump: idx: 4 offset: f400
+[0:    3.205528 ] [DHIS] write_debug_history_dump: idx: 3 offset: b800
+[0:    3.215723 ] [DHIS] write_debug_history_dump: idx: 2 offset: 7c00
+[0:    3.229925 ] [DHIS] write_debug_history_dump: idx: 1 offset: 4000
+[0:    3.243125 ] [DHIS] write_debug_history_dump: idx: 0 offset: 400
+[0:    3.258328 ] [DHIS] write_debug_history_dump: idx: 64 offset: f0400
+[0:    3.258334 ] [DHIS] write_debug_history_dump: 64: p[0] is NULL, , break
+[0:    3.265715 ] [SDWB] flush_write_buf: LV2: 1: 1ba00 ++ 168
+[0:    3.265721 ] [SDWB] close_storage_write_buf: outbuf is closed
+[0:    3.265724 ] [DHIS] write_debug_history_dump: total written size: 1bb68
+[0:    3.265728 ] [DPRM] dprm_add_rdx_dump: DebugHistory: d00100000000++100000
+[0:    3.265733 ] [DPRM] dprm_add_rdx_dump: found previous rdx entry: DebugHistory, 0, update it
+[0:    3.272099 ] [DHIS] write_debug_history_dump: done: 1bb68
+[0:    3.272105 ] [SECD] sec_debug_work:  --- in the pipe, five by five --- 
+[0:    3.298645 ] ReadFGRegisterWord: REG(0x5) = 0x7a3d
+[0:    3.299341 ] ReadFGRegisterWord: REG(0x5) = 0x7a3d
+[0:    3.299347 ] s2mu106_fuel_gauge_read_vcell: vbat(3819)
+[0:    3.299994 ] ReadFGRegisterWord: REG(0x9) = 0x1e2f
+[0:    3.300643 ] ReadFGRegisterWord: REG(0x9) = 0x1e2f
+[0:    3.300649 ] s2mu106_fuel_gauge_read_soc: raw capacity (0x1e2f:4716)
+[0:    3.300653 ] s2mu106_fuel_gauge_read_soc: SOC 2 digit accuracy: 47%
+[0:    3.326944 ] s2mu106_adc_read_temp: ch = 1, temp = 26, temp_adc = 1984
+[0:    3.333317 ] add_logbuf:  has 0 size, skip it
+[0:    3.333321 ] add_logbuf:  has 0 size, skip it
+[0:    3.333325 ] add_logbuf:  has 0 size, skip it
+[0:    3.333328 ] add_logbuf:  has 0 size, skip it
+[0:    3.333332 ] add_logbuf:  has 0 size, skip it
+[0:    3.333335 ] add_logbuf:  has 0 size, skip it
+[0:    3.333338 ] add_logbuf:  has 0 size, skip it
+[0:    3.333347 ] show_all_logbuf ------
+[0:    3.333351 ]     auto_comment: 0x9120ab00 ~ 0x9120ba3c [O]
+[0:    3.333357 ]       extra_info: 0x9120bc00 ~ 0x9121bc00 [O]
+[0:    3.333363 ]        acpm_dump: 0x9000c800 ~ 0x90034800 [O]
+[0:    3.333370 ]           header: 0xf0000000 ~ 0xf0010000 [O]
+[0:    3.333378 ]           kernel: 0xf0010000 ~ 0xf0210000 [O]
+[0:    3.333385 ]         platform: 0xf0210000 ~ 0xf0610000 [O]
+[0:    3.333392 ]              sfr: 0xf0610000 ~ 0xf0710000 [O]
+[0:    3.333401 ]     arrdumpreset: 0xf0710000 ~ 0xf0b10000 [O]
+[0:    3.333406 ]              bcm: 0xf0b10000 ~ 0xf0f10000 [O]
+[0:    3.333414 ]              llc: 0xf0f10000 ~ 0xf1310000 [O]
+[0:    3.333423 ]           pstore: 0xf1310000 ~ 0xf1318000 [O]
+[0:    3.333430 ]          kevents: 0xf1318000 ~ 0xf1b18000 [O]
+[0:    3.333437 ]            fatal: 0xf1b18000 ~ 0xf1f18000 [O]
+[0:    3.333445 ]              tsp: 0x91400000 ~ 0x91440000 [X]
+[0:    3.333453 ]             disp: 0x91440100 ~ 0x91540100 [X]
+[0:    3.333461 ]              avc: 0x91540200 ~ 0x91580200 [X]
+[0:    3.333469 ]              el2: 0x91580300 ~ 0x915c0300 [X]
+[0:    3.333477 ]          teegris: 0xed310000 ~ 0xed312000 [O]
+[0:    3.333484 ]              aud: 0x915c2500 ~ 0x915c4500 [O]
+[0:    3.333493 ] end ---------
+[0:    3.335004 ] panel_get_exynos_panel_info: default(0) mode 0 720x1600 clk 550 20 porch 46 32 16 60 10 22
+[0:    3.335015 ] DSIM wait LP11 after sending cmds(0)
+[0:    3.335020 ] set_gpio_lcd_power:[1] +
+[0:    3.339119 ] set_gpio_lcd_power: td4150
+[0:    3.341973 ] set_gpio_lcd_power:[1] -
+[0:    3.342397 ] dsim_reg_set_clocks:hs:550, p:2, m:338, s:3, k:30247
+[0:    3.342492 ] dsim_reg_enable_eotp: 1
+[0:    3.418551 ] dsim_probe id read with LPDT
+[0:    3.419564 ] read completed by previous int
+[0:    3.420576 ] read completed by previous int
+[0:    3.421588 ] read completed by previous int
+[0:    3.421593 ] dsim_probe panel id(Dx): 0x8af240
+[0:    3.421598 ] find_panel_info:nt36575_default [0][O] with id 0x8AF240
+[0:    3.421603 ] find_panel_info:Found matched panel nt36575_default with id 0x8AF240
+[0:    3.421608 ] panel_get_exynos_panel_info: nt36575_default mode 0 720x1600 clk 550 20 porch 46 32 16 60 10 22
+[0:    3.421620 ] dsim_probe tx init-seq with LPDT
+[0:    3.421625 ] panel_init +
+[0:    3.631514 ] dsim0 driver(video mode) has been probed.
+[0:    3.631519 ] dpp_probe
+[0:    3.631522 ] dpp-2's attr is (0x00050087)
+[0:    3.631527 ] dpp(2) init resources.
+[0:    3.631540 ]  dpp_reg_configure_params : AFBC is not supported
+[0:    3.631543 ] dpp2 is probed successfully
+[0:    3.631547 ] decon-int: max win4, video mode, sw trigger
+[0:    3.631551 ] single dsi mode
+[0:    3.631562 ] Display 1st window(0) xres(720) yres(1600) win_start_pos(0) win_end_pos(63f02cf)
+[0:    3.631591 ] panel_display_on +
+[0:    3.681705 ] decon0 registered successfully
+[0:    3.681712 ] lcd_type : 0x8af240
+[0:    3.681717 ] check sbl_shell mode
+[0:    3.681744 ] [CM] get random number: start
+[0:    3.681794 ] [CM] get random number: success
+[0:    3.696186 ] is_normal_booting: MINFORM: 80
+[0:    3.696193 ] is_normal_booting: minform is reset value
+[0:    3.696197 ] Not Support pdic_wait_auth
+[0:    3.696546 ] s2mu106_muic_get_adc_value: ADC:0x1f
+[0:    3.696551 ] pdic_s2mu106_read_adc:
+[0:    3.696875 ] pdic_s2mu106_read_adc: RID = 00(RID_0)
+[0:    3.696880 ] s2mu106_check_jig_adc_value_ex: jig_adc=1f, cc_adc=00
+[0:    3.696885 ] ifconn_check_jig_adc_value: ret[0]
+[0:    3.696889 ] sbl_check_download: 0
+[0:    3.696906 ] [CM] get random number: start
+[0:    3.696941 ] [CM] get random number: success
+[0:    3.711317 ] sbl_check_upload: Upload Disable (0)
+[0:    3.711322 ] sbl_check_upload: DP
+[0:    3.713454 ] user_dram_test_flag : 0.
+[0:    3.713459 ] ifconn_get_jig_status: PDIC Mode
+[0:    3.713463 ] pdic_s2mu106_read_adc:
+[0:    3.713787 ] pdic_s2mu106_read_adc: RID = 00(RID_0)
+[0:    3.713792 ] ifconn_is_pdic_jig_device: rid=00
+[0:    3.713797 ] ifconn_get_charger_status:
+[0:    3.714491 ] s2mu106_get_vbvolt: apple: 0x04, dev3: 0x00
+[0:    3.714496 ] s2mu106_get_vbvolt: vbvolt: 0x00
+[0:    3.714500 ] pdic_s2mu106_read_adc:
+[0:    3.714824 ] pdic_s2mu106_read_adc: RID = 00(RID_0)
+[0:    3.714829 ] pdic_is_valid_charger: Invalid charger
+[0:    3.714832 ] ifconn_get_charger_status: valid_charger=0
+[0:    3.715344 ] s2mu106_adc_read_temp: ch = 1, temp = 26, temp_adc = 1984
+[0:    3.715352 ] check_pm_status: battery temp: 26, charger: 0, wireless: 0
+[0:    3.715358 ] is_normal_booting: MINFORM: 80
+[0:    3.715363 ] is_normal_booting: minform is reset value
+[0:    3.717491 ] check_pm_status: WDT/ WARMRESET Reset, do not enter LPM mode.
+[0:    3.717538 ] get_key_status: KEY NUM(256), VALUE(0)
+[0:    3.717542 ] vibrator_on
+[0:    3.819685 ] drawimg: type: 0
+[0:    3.845166 ] read 'logo.jpg'(55732) completed.
+[0:    3.888790 ] ReadFGRegisterWord: REG(0x5) = 0x7a3d
+[0:    3.889441 ] ReadFGRegisterWord: REG(0x5) = 0x7a3d
+[0:    3.889446 ] s2mu106_fuel_gauge_read_vcell: vbat(3819)
+[0:    3.890094 ] ReadFGRegisterWord: REG(0x9) = 0x1e2f
+[0:    3.890789 ] ReadFGRegisterWord: REG(0x9) = 0x1e2f
+[0:    3.890794 ] s2mu106_fuel_gauge_read_soc: raw capacity (0x1e2f:4716)
+[0:    3.890799 ] s2mu106_fuel_gauge_read_soc: SOC 2 digit accuracy: 47%
+[0:    3.915167 ] starting app sbl_boot
+[0:    3.915177 ] RST_STAT: 0x20000000
+[0:    3.915181 ] [DPRM] prepare_for_booting: initialize debug param elements
+[0:    3.915184 ] [DPRM] prepare_for_booting: reset reason(0), debug flag(1), final kmsg(0x55), dprm once(NULL)
+[0:    3.952002 ] [DPRM] erase_debug_param: TYPE: 2 / BLKLEN: 800
+[0:    3.952007 ] [DPRM] dprm_erase: base: 1f000 len: 800
+[0:    3.958126 ] [Fchandler]Jenkins build #6
+[0:    3.958134 ] load_boot_images: loading boot image from 282624..
+[0:    4.454266 ] page size: 0x00000800
+[0:    4.454271 ] kernel size: 0x01f3b818
+[0:    4.454274 ] ramdisk size: 0x001a2700
+[0:    4.454278 ] recovery DTBO size: 0x00000000
+[0:    4.454282 ] DTB size: 0x00022404
+[0:    4.454288 ] [TIMA trusted boot]: SEAndroid MAGIC failure (boot.img)
+[0:    4.454292 ] [CM] erase public_key: start
+[0:    4.454307 ] [CM] erase public_key: success
+[0:    4.467078 ] print_wb_snapshot
+[0:    4.467084 ] 000000 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |................|
+[0:    4.467109 ] 000010 : 43 55 53 54 4F 4D 00 00 00 00 00 00 00 00 00 00 |CUSTOM..........|
+[0:    4.467133 ] 000020 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |................|
+[0:    4.467158 ] 000030 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |................|
+[0:    4.467182 ] 000040 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |................|
+[0:    4.467207 ] 000050 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |................|
+[0:    4.467232 ] 000060 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |................|
+[0:    4.467257 ] 000070 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |................|
+[0:    4.467282 ] 000080 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |................|
+[0:    4.467309 ] 000090 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |................|
+[0:    4.467336 ] 0000A0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |................|
+[0:    4.467362 ] 0000B0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |................|
+[0:    4.467386 ] 0000C0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |................|
+[0:    4.467411 ] 0000D0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |................|
+[0:    4.467439 ] 0000E0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |................|
+[0:    4.467466 ] 0000F0 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |................|
+[0:    4.467494 ] 
+[0:    4.467497 ] Send info to CP secure table 21
+[0:    4.467916 ] set_tzpc_secureport_fps: TEEGRIS - successfully protected in Fingerprint 0x00000007
+[0:    4.467928 ] [UFDT] BOOT IMG HDR V2.. FINDING DTB ENTRY
+[0:    4.467986 ] [UFDT] Big Find DTB Entry[0]: Rev:(S:0, E:255, X:0, D:6)
+[0:    4.468049 ] [UFDT] FINDING DTBO ENTRY
+[0:    4.588997 ] [UFDT] Big Find DTBO Entry[4]: Rev:(S:6, E:32, X:0, D:6)
+[0:    4.624902 ] [UFDT] DT Overlay Complete!
+[0:    4.624912 ] avbops functions are set successfully
+[0:    4.624925 ] avb_slot_verify.c:818: DEBUG: Loading vbmeta struct from partition 'vbmeta'.
+avb_slot_verify.c:881: ERROR: vbmeta: Error verifying vbmeta image: OK_NOT_SIGNED
+avb_slot_verify.c:328: DEBUG: load_and_verify_hash_partition: START
+avb_slot_verify.c:422: DEBUG: boot: Loading entire partition.
+avb_slot_verify.c:566: DEBUG: boot: hash verification succeed.
+avb_slot_verify.c:328: DEBUG: load_and_verify_hash_partition: START
+avb_slot_verify.c:422: DEBUG: dtbo: Loading entire partition.
+avb_slot_verify.c:566: DEBUG: dtbo: hash verification succeed.
+avb_main : Check Samsung Secure Info
+[0:    5.018562 ] GetSignerVer : None
+[0:    5.018568 ] Verify_Signature_Ecdsa 0x92200000 4240, 0x92200e80 512
+[0:    5.033124 ] Verify_Signature_Ecdsa: failed.(FDAA0032)
+[0:    5.033129 ] check_signature (VBMETA) invalid.
+[0:    5.033133 ] set_ddi_kernel_type : VBMETA, 0x200
+[0:    5.033140 ]  No need to update kernel type.
+[0:    5.033144 ] make_security_decisions : (VBMETA)
+[0:    5.033151 ] save_wb_snapshot: already saved
+[0:    5.033155 ] [EFUSE] warranty bit is already set.
+[0:    5.062654 ] Verify_Signature_Ecdsa 0x92200000 747124, 0x922b6464 512
+[0:    5.072645 ] Verify_Signature_Ecdsa: failed.(FDAA0001)
+[0:    5.072649 ] check_signature (DTBO) invalid.
+[0:    5.072654 ] update_image_status_auth: Status for DTBO image is already custom
+[0:    5.072659 ] set_ddi_kernel_type : DTBO, 0x20
+[0:    5.072663 ]  No need to update kernel type.
+[0:    5.072666 ] make_security_decisions : (DTBO)
+[0:    5.072670 ] save_wb_snapshot: already saved
+[0:    5.072672 ] [EFUSE] warranty bit is already set.
+[0:    5.515289 ] Verify_Signature_Ecdsa 0x92200000 34609152, 0x943015f0 512
+[0:    5.611504 ] Verify_Signature_Ecdsa: failed.(FDAA0031)
+[0:    5.611508 ] check_signature (BOOT) invalid.
+[0:    5.611513 ] update_image_status_auth: Status for BOOT image is already custom
+[0:    5.611517 ] set_ddi_kernel_type : BOOT, 0x2
+[0:    5.611521 ]  No need to update kernel type.
+[0:    5.611524 ] make_security_decisions : (BOOT)
+[0:    5.611528 ] save_wb_snapshot: already saved
+[0:    5.611530 ] [EFUSE] warranty bit is already set.
+[0:    5.611533 ] avb_main : vbmeta type : 3
+[0:    5.611537 ] get_sign_info: (VBMETA)
+[0:    5.633803 ] GetSignerVer : None
+[0:    5.633809 ] [AVB 2.0 ERR] authentication fail [ret: 0x3] (orange)
+[0:    5.633812 ] drawimg: type: 13
+[0:    5.654025 ] read 'svb_orange.jpg'(66808) completed.
+[0:   15.684537 ] vbmeta: AVB key length is zero
+[0:   15.684543 ] [CM] block verified boot commands: start
+[0:   15.684560 ] [CM] block verified boot commands: success
+[0:   15.684563 ] [AVB] Root of trust error ret: 0xFDAA4003
+[0:   15.684567 ] AVB: iccc_os_version: 16 (2)
+[0:   15.684571 ] AVB: os_version: 0x16
+[0:   15.684574 ] AVB: os_patch_level: 0x20261101
+[0:   15.684576 ] AVB: vendor_patch_level: 0x20240501
+[0:   15.684579 ] AVB: boot_patch_level: 0x0
+[0:   15.684586 ] i: 379
+[0:   15.684589 ] cmdline: androidboot.vbmeta.device=PARTUUID=52444E41-494F-2044-5642-4D4554410000 androidboot.vbmeta.avb_version=1.1 androidboot.vbmeta.device_state=unlocked androidboot.vbmeta.hash_alg=sha256 androidboot.vbmeta.size=3712 androidboot.vbmeta.digest=a72174f6e72ef22e6c8040a278e762be3f0ecf57e0f371431a7ae900d9c2b7ee androidboot.vbmeta.invalidate_on_error=yes androidboot.veritymode=enforcing
+[0:   15.684593 ] avb_cmdline : androidboot.vbmeta.device=PARTUUID=52444E41-494F-2044-5642-4D4554410000 androidboot.vbmeta.avb_version=1.1 androidboot.vbmeta.device_state=unlocked androidboot.vbmeta.hash_alg=sha256 androidboot.vbmeta.size=3712 androidboot.vbmeta.digest=a72174f6e72ef22e6c8040a278e762be3f0ecf57e0f371431a7ae900d9c2b7ee androidboot.vbmeta.invalidate_on_error=yes androidboot.veritymode=enforcing androidboot.verifiedbootstate=orange
+[0:   15.684886 ] secure smc success!!! (0xf950d018)
+[0:   15.684894 ] DDI value :0x0000022e
+[0:   15.684898 ] blk_set_boot_wp(1):boot mode = 2,
+[0:   15.684903 ] blk_set_boot_wp: MMC mode
+[0:   15.686920 ] MMC0: set write protection (boot partition)
+[0:   15.686923 ] DDI value :0x0000022e
+[0:   15.686929 ] [eMMC] : name:LDFW, 0x00034000 0x00004000
+[0:   15.686936 ] [eMMC] : Set WP for LDFW, Start : 0x00034000, Length : 0x00004000
+[0:   15.686943 ] blk_set_user_wp:boot mode = 2,
+[0:   15.686947 ] blk_set_user_wp: MMC mode
+[0:   15.686951 ] MMC0: wp_group_size = 0x4000
+[0:   15.689965 ] MMC0: set write protection (user partition)
+[0:   15.689969 ] [eMMC] : name:CPEFS, 0x00018000 0x00004000
+[0:   15.689975 ] [eMMC] : Set WP for CPEFS, Start : 0x00018000, Length : 0x00004000
+[0:   15.689982 ] blk_set_user_wp:boot mode = 2,
+[0:   15.689985 ] blk_set_user_wp: MMC mode
+[0:   15.689988 ] MMC0: wp_group_size = 0x4000
+[0:   15.693001 ] MMC0: set write protection (user partition)
+[0:   15.693005 ] [eMMC] : name:TZSW, 0x00038000 0x00000c00
+[0:   15.693012 ] set_wp_requested_partition : add TZAR partition
+[0:   15.693015 ] [eMMC] : Set WP for TZSW, Start : 0x00038000, Length : 0x00004000
+[0:   15.693022 ] blk_set_user_wp:boot mode = 2,
+[0:   15.693025 ] blk_set_user_wp: MMC mode
+[0:   15.693029 ] MMC0: wp_group_size = 0x4000
+[0:   15.696042 ] MMC0: set write protection (user partition)
+[0:   15.710344 ] load cp header successful
+[0:   15.710353 ] SEC_DRAM_BASE[0xbc900000]
+[0:   15.710357 ] SEC_DRAM_SIZE[0x3700000]
+[0:   15.710371 ] SEC_PGTBL_BASE[0xe0000000]
+[0:   15.710375 ] SEC_PGTBL_SIZE[0xd00000]
+[0:   15.710379 ] [UFDT] FINDING EDTBO ENTRY
+[0:   15.710382 ] read_edtbo : edtbo doesn't exist.
+[0:   15.710386 ] [UFDT] There is no EDTBO. Keep going to boot with the original dt
+[0:   15.730551 ] init_cmdline: default: console=ram loglevel=4
+[0:   15.730803 ] set_minform_magic: before: 80 (type: 3, magic: 0)
+[0:   15.730810 ] set_minform_magic: after: 80
+[0:   15.730815 ] set_minform_magic: before: 80 (type: 2, magic: 0)
+[0:   15.730821 ] set_minform_magic: after: 0
+[0:   15.730826 ] set_minform_magic: before: 0 (type: 0, magic: 4e)
+[0:   15.730832 ] set_minform_magic: after: 4e000000
+[0:   15.730850 ] check_rustproof [1,0] Off
+[0:   15.730862 ] check_pdic_info: [1] PDIC
+[0:   15.733057 ] ucs flag is Unknown
+[0:   15.733059 ] ucs flag : 00 00 00 00
+[0:   15.733120 ] [DCOM] sec_debug_rooting_info: ddi set and warranty unset
+[0:   15.733414 ] [COMM] retouch_auto_comment: START @9120ab00
+[0:   15.733461 ] [COMM] retouch_auto_comment: END
+[0:   15.733464 ] [SECD] remove_sec_debug_magic: remove some magics
+[0:   15.733467 ] [SECD] set_dinf_magic: write dinf : 25b7ce71
+[0:   15.733472 ] get_cmdline_buffer: last Index: 9ec|1000
+[0:   15.738426 ] Attached DDI id is [0x0]
+[0:   15.741554 ] challenge_size is 0 0
+[0:   15.745801 ] afw flag is Unknown [afw flag : 00 00 00 00]
+[0:   15.745808 ] convert_WB_reason_to_char : 0x30c -> '2'
+[0:   15.745817 ] ================ ICCC INFO ================
+[0:   15.745821 ] [ICCC] rp_ver = 0xc
+[0:   15.745824 ] [ICCC] kernel_rp = 0xc
+[0:   15.745826 ] [ICCC] system_rp = 0xc
+[0:   15.745829 ] [ICCC] test_bit = 0x0
+[0:   15.745833 ] [ICCC] sec_boot = 0x1
+[0:   15.745836 ] [ICCC] react_lock = 0xffffffff
+[0:   15.745839 ] [ICCC] kiwi_lock = 0xffffffff
+[0:   15.745843 ] [ICCC] frp_lock = 0x0
+[0:   15.745846 ] [ICCC] cc_mode = 0xffffffff
+[0:   15.745849 ] [ICCC] mdm_mode = 0x0
+[0:   15.745851 ] [ICCC] sysscope_flag = 0xffffffff
+[0:   15.745854 ] [ICCC] afw_value = 0xffffffff
+[0:   15.745857 ] [ICCC] image_status_bl = 0x2
+[0:   15.745860 ] [ICCC] WbHistory = '2'
+[0:   15.745863 ] [ICCC] ap_serial
+[0:   15.745865 ] [ICCC] em_status = 0x0
+[0:   15.745868 ] [ICCC] em_token = 0x0
+[0:   15.745871 ] [ICCC] image_status[i] = 0x3 0x3 0x2 0x2 0x0 0x2 0x2 0x2 0x2 0x8 0x3 0x0 
+[0:   15.745888 ] [ICCC] curr_bin_status = 0x1
+[0:   15.745891 ] [ICCC] warranty_bit = 0x1
+[0:   15.745894 ] [ICCC] kap_status = 0xffffffff
+[0:   15.745896 ] [ICCC] dmv_status = 0xffffffff
+[0:   15.745899 ] [ICCC] verified_boot_state : 2
+[0:   15.745902 ] [ICCC] device_locked : 0
+[0:   15.745905 ] [ICCC] os_version : 0x40000 (16.0.0)
+[0:   15.745911 ] [ICCC] os_patch_level : 0x1ab (11.26)
+[0:   15.745915 ] [ICCC] verified_boot_key
+[0:   15.745918 ] 0x00000000: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |................
+[0:   15.745959 ] 0x00000010: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |................
+[0:   15.745997 ] [ICCC] boot_patch_level = 0xffff8300
+[0:   15.746000 ] [ICCC] vendor_patch_level = 0x985
+[0:   15.746002 ] [ICCC] verified_boot_hash
+[0:   15.746005 ] 0x00000000: a7 21 74 f6 e7 2e f2 2e 6c 80 40 a2 78 e7 62 be |.!t.....l.@.x.b.
+[0:   15.746038 ] 0x00000010: 3f 0e cf 57 e0 f3 71 43 1a 7a e9 00 d9 c2 b7 ee |?..W..qC.z......
+[0:   15.746072 ] ===========================================
+[0:   15.746076 ] secure info base: 0xf950c480, SMC Num: 0xb2000202, sizeof(smc_secure_info_t): 256
+[0:   15.746515 ] secure smc success!!!
+[0:   15.746519 ] svb_result: 0x1 and SMC Num = 0xb2000202
+[0:   15.746589 ] iccc_save_SVB_result : secure smc success!!!
+[0:   15.746652 ] iccc_data_lock : secure smc success!!!
+[0:   15.746898 ] [TEEGRIS] disable handler execution, ret = 0x0
+[0:   15.746912 ] RPMB: key blocking: success
+[0:   15.746917 ] RPMB: hmac blocking: success
+[0:   15.746920 ] [OTP] OTP_SW_BLOCK enable start
+[0:   15.746927 ] [OTP] OTP_SW_BLOCK enable success
+[0:   15.760738 ] ReadFGRegisterWord: REG(0x5) = 0x7848
+[0:   15.761434 ] ReadFGRegisterWord: REG(0x5) = 0x7848
+[0:   15.761439 ] s2mu106_fuel_gauge_read_vcell: vbat(3758)
+[0:   15.762134 ] ReadFGRegisterWord: REG(0x9) = 0x1e29
+[0:   15.762829 ] ReadFGRegisterWord: REG(0x9) = 0x1e29
+[0:   15.762835 ] s2mu106_fuel_gauge_read_soc: raw capacity (0x1e29:4712)
+[0:   15.762841 ] s2mu106_fuel_gauge_read_soc: SOC 2 digit accuracy: 47%
+[0:   15.775563 ] [DPRM] erase_debug_param: TYPE: 5 / BLKLEN: 400
+[0:   15.775567 ] [DPRM] dprm_erase: base: 20400 len: 400
+[0:   15.781601 ] [SDWB] initialize_storage_write_buf: 5: (0++7fe00) 0xf951d390
+[0:   16.580962 ] [BRST] make_boot_reset_dump: f951d390 ++ f062
+[0:   16.584103 ] [W] 5: 0xf951d390 -> 0++f000 w: 0xf951d390 -> 0(0)++f000
+[0:   16.588356 ] [W] 5: 0xf951d390 -> f000++62 w: 0xf951d390 -> f000(78)++0 mablk: size mw: f000(78)++62 -> 0xf951d390 copy_size: 62
+[0:   16.588360 ] [SDWB] flush_write_buf: LV2: 5: f000 ++ 62
+[0:   16.588365 ] [SDWB] close_storage_write_buf: outbuf is closed
+[0:   16.588368 ] [BRST] make_boot_reset_dump: total written size: f062
+[0:   16.588372 ] [DPRM] dprm_add_rdx_dump: BootReset: d00500000000++7fe00
+[0:   16.588377 ] [DPRM] dprm_add_rdx_dump: found previous rdx entry: BootReset, 1, update it
+[0:   16.594744 ] [W] 2: 0xf9302ad8 -> 8000++298 w: 0xf9302ad8 -> 8000(40)++200 mablk: size mw: 8200(41)++98 -> 0xf9302cd8 copy_size: 98
+[0:   16.594749 ] drawimg: type: 0
+[0:   16.619227 ] read 'logo.jpg'(55732) completed.
+[0:   16.648970 ] drawimg: type: 14
+[0:   16.711116 ] read 'booting_warning.jpg'(49917) completed.
+[0:   16.730213 ] UPLOAD_MODE 0, Set S2D LOW, DUMP_DIS
+[0:   16.730296 ] Starting kernel...
